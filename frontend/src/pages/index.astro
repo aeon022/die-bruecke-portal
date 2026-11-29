@@ -16,6 +16,7 @@ import Pionier from '../components/home/Pionier.astro';
 import CTA from '../components/home/CTA.astro';
 import ZeitungTeaser from '../components/home/ZeitungTeaser.astro';
 import GutscheinHinweis from '../components/common/GutscheinHinweis.astro';
+import MitgliedHinweis from '../components/common/MitgliedHinweis.astro';
 import Einfach from '../components/Einfach.astro';
 import Safelist from '../components/Safelist.astro';
 
@@ -136,7 +137,9 @@ const seoDescription = heroSubline.replace(/<[^>]*>/g, '');
             image={heroImg} 
         />
         </div>
-        
+
+        <MitgliedHinweis />
+
         <Events highlightEvent={highlightEvent} upcomingEvents={upcomingEvents} weekEvents={weekEvents} />
         <ZeitungTeaser />
         <GutscheinHinweis variant="band" />
