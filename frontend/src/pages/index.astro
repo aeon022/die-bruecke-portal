@@ -14,8 +14,7 @@ import Projects from '../components/home/Projects.astro';
 import Partners from '../components/home/Partners.astro';
 import Pionier from '../components/home/Pionier.astro';
 import CTA from '../components/home/CTA.astro';
-import ZeitungTeaser from '../components/home/ZeitungTeaser.astro';
-import GutscheinHinweis from '../components/common/GutscheinHinweis.astro';
+import ZeitungGutschein from '../components/home/ZeitungGutschein.astro';
 import MitgliedHinweis from '../components/common/MitgliedHinweis.astro';
 import Einfach from '../components/Einfach.astro';
 import Safelist from '../components/Safelist.astro';
@@ -141,8 +140,7 @@ const seoDescription = heroSubline.replace(/<[^>]*>/g, '');
         <MitgliedHinweis />
 
         <Events highlightEvent={highlightEvent} upcomingEvents={upcomingEvents} weekEvents={weekEvents} />
-        <ZeitungTeaser />
-        <GutscheinHinweis variant="band" />
+        <ZeitungGutschein />
         <Services services={dbServices} />
         <Foundation />
         <Projects />
