@@ -8,6 +8,8 @@ import PinyAstro from '@pinegrow/piny-astro';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
+  // Astro 7 entfernt beim Komprimieren Leerzeichen zwischen Tags komplett (Astro 5 nicht) – das verschob u. a. die Hero-Überschrift. Daher aus (29.11.2026).
+  compressHTML: false,
   // WICHTIG: Die Live-Domain hier definieren
   site: 'https://diebruecke.social',
 

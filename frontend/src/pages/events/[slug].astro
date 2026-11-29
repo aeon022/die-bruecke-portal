@@ -356,6 +356,12 @@ const shareMail = 'mailto:?subject=' + encodeURIComponent(event.title + ' – Di
 
             {/* --- TICKETS & ACTIONS --- */}
             <div class="space-y-4">
+              {event.is_free_entry ? (
+                <div class="w-full text-center rounded-2xl py-5 px-4 bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-800">
+                  <span class="flex items-center justify-center gap-2 font-bold text-lg text-emerald-800 dark:text-emerald-300"><i class="fa-solid fa-heart" aria-hidden="true"></i>Eintritt frei</span>
+                  <span class="block text-sm text-emerald-700 dark:text-emerald-400 mt-1">Freiwillige Spende vor Ort – keine Tickets nötig</span>
+                </div>
+              ) : (
               <a
                 href={isSoldOut ? '/contact' : ticketUrl}
                 target={isSoldOut ? undefined : ticketTarget}
@@ -375,6 +381,7 @@ const shareMail = 'mailto:?subject=' + encodeURIComponent(event.title + ' – Di
                   <div class="absolute inset-0 w-full h-full bg-gradient-to-r from-transparent via-white/20 dark:via-black/10 to-transparent -translate-x-full group-hover:animate-shine"></div>
                 )}
               </a>
+              )}
 
               {/* Nur bei knappen Karten anzeigen (tickets_left kommt alle 15 Min. aus pretix) */}
               {pretixLink && ticketsLeft !== null && ticketsLeft <= 30 && (
@@ -389,7 +396,7 @@ const shareMail = 'mailto:?subject=' + encodeURIComponent(event.title + ' – Di
 
               {/* --- NEU: ERMÄßIGUNGEN (GLOBAL SETTINGS) --- */}
               {/* Zeigt die Ermäßigungen nur an, wenn in global_settings 'event_discounts_info' gefüllt ist */}
-              {globalSettings?.event_discounts_info && (
+              {globalSettings?.event_discounts_info && !event.is_free_entry && (
                 <div class="bg-yellow-50 dark:bg-yellow-900/10 border border-yellow-100 dark:border-yellow-900/30 rounded-xl p-4 mt-4">
                    <div class="flex items-center gap-2 mb-2 text-yellow-800 dark:text-yellow-200 font-bold text-sm uppercase tracking-wider">
                        <i class="fa-solid fa-percent text-yellow-600 dark:text-yellow-400"></i>
@@ -490,7 +497,7 @@ const shareMail = 'mailto:?subject=' + encodeURIComponent(event.title + ' – Di
     </div>
     <a href={isSoldOut ? '/contact' : ticketUrl} target={isSoldOut ? undefined : ticketTarget} rel={isSoldOut ? undefined : ticketRel}
       class:list={['shrink-0 inline-flex items-center gap-2 px-5 py-3 rounded-xl font-bold text-sm', pretixLink && !isSoldOut ? 'bg-rose-600 text-white' : 'bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300']}>
-      <i class="fa-solid fa-ticket" aria-hidden="true"></i>{isSoldOut ? 'Ausverkauft' : pretixLink ? 'Tickets' : 'Infos'}
+      <i class="fa-solid fa-ticket" aria-hidden="true"></i>{event.is_free_entry ? 'Eintritt frei' : isSoldOut ? 'Ausverkauft' : pretixLink ? 'Tickets' : 'Infos'}
     </a>
   </div>
 
