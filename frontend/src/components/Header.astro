@@ -95,7 +95,7 @@ const menuItems = [
               <i class="fa-solid fa-bars text-lg md:text-xl group-hover:scale-110 transition-transform" aria-hidden="true"></i>
             </span>
             <span class="icon-x pointer-events-none absolute inset-0 flex items-center justify-center opacity-0 transition-opacity duration-300">
-              <i class="fa-solid fa-xmark text-lg md:text-xl text-rose-600"></i>
+              <i class="fa-solid fa-xmark text-lg md:text-xl text-rose-600 dark:text-rose-400"></i>
             </span>
         </div>
         <span class="font-bold text-xs md:text-sm tracking-wide">Menü</span>
@@ -144,7 +144,7 @@ const menuItems = [
         
         {/* Schließen Button */}
         <button id="btnCloseNavMobile" class="h-10 md:h-12 pl-3 pr-4 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-white/10 flex items-center justify-center gap-2 text-slate-900 dark:text-white shadow-sm active:scale-95 transition-transform" aria-label="Menü schließen">
-             <i class="fa-solid fa-xmark text-lg text-rose-600"></i>
+             <i class="fa-solid fa-xmark text-lg text-rose-600 dark:text-rose-400"></i>
              <span class="font-bold text-xs tracking-wide">Schließen</span>
         </button>
     </div>
@@ -211,7 +211,7 @@ const menuItems = [
             </span>
 
             {item.sub && (
-              <a href={item.sub.href} class:list={['relative z-10 mt-2 md:mt-3 inline-flex items-center gap-1.5 self-start text-[11px] md:text-xs font-bold uppercase tracking-widest transition-colors', 'text-rose-600 md:text-rose-300 hover:text-rose-700 md:hover:text-white']}>
+              <a href={item.sub.href} class:list={['relative z-10 mt-2 md:mt-3 inline-flex items-center gap-1.5 self-start text-[11px] md:text-xs font-bold uppercase tracking-widest transition-colors', 'text-rose-600 dark:text-rose-400 md:text-rose-300 hover:text-rose-700 dark:hover:text-rose-300 md:hover:text-white']}>
                 {item.sub.title} <i class="fa-solid fa-arrow-right text-[10px]" aria-hidden="true"></i>
               </a>
             )}
@@ -284,7 +284,7 @@ const menuItems = [
       box-shadow: 0 4px 20px rgba(0,0,0,0.03) !important;
   }
   html.dark #header-shell.is-float #main-header { 
-      background-color: rgba(15, 23, 42, 0.85) !important;
+      background-color: color-mix(in oklab, var(--color-slate-900) 85%, transparent) !important;
       border: 1px solid rgba(255, 255, 255, 0.08) !important;
   }
 
@@ -296,7 +296,7 @@ const menuItems = [
 
         background-color: rgb(51, 65, 85); 
       }
-      html.dark #header-shell.is-float #navOverlay { background-color: rgb(30, 41, 59); }
+      html.dark #header-shell.is-float #navOverlay { background-color: var(--color-slate-800); }
   }
 
   /* --- MOBILE IOS HARD FIX: HEADER WEG --- */

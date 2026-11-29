@@ -23,18 +23,37 @@
   --border: #e2e8f0;         /* Slate 200 */
 }
 
-/* DARK MODE - "Nice Dark Blue" */
+/* DARK MODE – Variante B „Bordeaux-Nacht“ (coolors-inspiriert, 29.11.2026) */
 .dark {
-  --primary: #f8fafc;        /* Slate 50 (Text) */
-  --secondary: #94a3b8;      /* Slate 400 (Subtext) */
-  
-  /* DIE KARTEN/HEADER FARBE (Sattes Dunkelblau) */
-  --surface: #1e293b;        /* Slate 800 */
-  
-  /* DER HINTERGRUND (Tieferes Dunkelblau) */
-  --surface-muted: #0f172a;  /* Slate 900 */
-  
-  --border: #334155;         /* Slate 700 */
+  --color-white: #ebe9ee;
+  --color-slate-950: #18191f;
+  --color-slate-900: #202128;
+  --color-slate-800: #2b2c34;
+  --color-slate-700: #3d3e46;
+  --color-slate-600: #52535b;
+  --color-slate-400: #a7a8b0;
+  --color-slate-300: #c8c9cf;
+  --color-slate-200: #dcdde2;
+  --color-rose-300: #f5b6be;
+  --color-rose-400: #f08c98;
+  --color-rose-500: #e46e7f;
+  --color-rose-600: #b53448;
+  --color-rose-700: #98293a;
+  --color-orange-500: #df8a52;
+
+  --primary: var(--color-white);
+  --secondary: var(--color-slate-400);
+  --surface: var(--color-slate-800);
+  --surface-muted: var(--color-slate-900);
+  --border: var(--color-slate-700);
+}
+
+/* Dezenter Lichtschein statt flacher Fläche */
+.dark body {
+  background-image:
+    radial-gradient(60rem 36rem at 90% -8rem, color-mix(in oklab, var(--color-rose-500) 7%, transparent), transparent 70%),
+    radial-gradient(48rem 30rem at -10% 40rem, color-mix(in oklab, var(--color-orange-500) 4%, transparent), transparent 70%);
+  background-repeat: no-repeat;
 }
 
 /* --- 3. BASE STYLES --- */

@@ -204,12 +204,12 @@ for (const e of events) {
         box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
     }
     html.dark .filter-bar-container.is-stuck {
-        background-color: rgba(15, 23, 42, 0.95) !important;
-        border-color: rgba(51, 65, 85, 0.8) !important;
+        background-color: color-mix(in oklab, var(--color-slate-900) 95%, transparent) !important;
+        border-color: color-mix(in oklab, var(--color-slate-700) 80%, transparent) !important;
     }
     html.dark .filter-btn.active:not(.when-btn) {
-        background-color: #ffffff !important;
-        color: #0f172a !important;
+        background-color: var(--color-white) !important;
+        color: var(--color-slate-900) !important;
     }
     .hide-scrollbar::-webkit-scrollbar { display: none; }
     /* Hinweis „hier geht's weiter“: rechter Rand blendet aus, solange gescrollt wird */

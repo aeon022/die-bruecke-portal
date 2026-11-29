@@ -514,7 +514,7 @@ const shareMail = 'mailto:?subject=' + encodeURIComponent(event.title + ' – Di
           </h2>
           <a
             href={sameSeries.length ? `/serien/${event.series.slug}` : '/events'}
-            class="hidden md:inline-flex items-center gap-2 text-rose-600 font-bold hover:text-slate-900 dark:hover:text-white transition-colors"
+            class="hidden md:inline-flex items-center gap-2 text-rose-600 dark:text-rose-400 font-bold hover:text-slate-900 dark:hover:text-white transition-colors"
           >
             Alles ansehen <i class="fa-solid fa-arrow-right"></i>
           </a>
@@ -583,7 +583,7 @@ const shareMail = 'mailto:?subject=' + encodeURIComponent(event.title + ' – Di
   .animate-shine { animation: shine 1.5s infinite; }
   .custom-scrollbar::-webkit-scrollbar { width: 4px; }
   .custom-scrollbar::-webkit-scrollbar-thumb { background-color: #cbd5e1; border-radius: 20px; }
-  html.dark .custom-scrollbar::-webkit-scrollbar-thumb { background-color: #475569; }
+  html.dark .custom-scrollbar::-webkit-scrollbar-thumb { background-color: var(--color-slate-600); }
   .is-stuck { border-top-left-radius: 40px; border-bottom-left-radius: 40px; box-shadow: -5px 0 20px -5px rgba(0,0,0,0.05); border-left: 1px solid rgba(255,255,255,0.1); }
   @media screen { .no-screen-only { display: none; } }
   @media print { .no-print { display: none !important; } }
