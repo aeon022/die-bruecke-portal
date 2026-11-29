@@ -130,6 +130,16 @@ const legals = [
                             ))}
                         </div>
                     )}
+
+                    {/* Spendenkonto: schlank unter den Social-Icons (Nutzer 29.11.2026) */}
+                    <div class="flex items-start gap-3 border-l-2 border-rose-500 pl-4">
+                        <i class="fa-solid fa-hand-holding-heart text-rose-500 mt-0.5" aria-hidden="true"></i>
+                        <p class="text-xs leading-relaxed text-slate-600 dark:text-slate-400">
+                            <span class="block font-bold uppercase tracking-wide text-slate-900 dark:text-white mb-1">Spendenkonto</span>
+                            IBAN <span class="font-mono font-bold text-slate-900 dark:text-white select-all whitespace-nowrap">AT34 2081 5034 0288 7370</span>
+                            <span class="whitespace-nowrap">· BIC <span class="font-mono font-bold text-slate-900 dark:text-white select-all">STSPAT2GXXX</span></span>
+                        </p>
+                    </div>
                 </div>
 
                 <div class="lg:col-span-2 lg:col-start-6">
@@ -157,16 +167,7 @@ const legals = [
                         <div class="absolute top-0 right-0 w-32 h-32 bg-rose-500/10 rounded-full blur-2xl -mr-10 -mt-10 group-hover:bg-rose-500/20 transition-colors duration-500"></div>
                         <h3 class="font-display font-bold text-slate-900 dark:text-white mb-2 relative z-10">Werde Brückenpfeiler</h3>
                         <p class="text-slate-700 dark:text-slate-400 text-xs mb-6 leading-relaxed relative z-10 font-medium">Dein Einsatz zählt. Ob Spende, Ehrenamt oder Besucher – bau mit uns an der Zukunft.</p>
-                        <a href="/join" class="inline-flex items-center justify-center w-full bg-slate-900 hover:bg-rose-600 dark:bg-white dark:hover:bg-rose-500 dark:text-slate-950 dark:hover:text-white text-white font-black uppercase tracking-widest py-3 rounded-xl transition-all duration-300 text-xs shadow-lg group/btn relative z-10"><span>Jetzt mitmachen</span><i class="fa-solid fa-arrow-right ml-2 group-hover/btn:translate-x-1 transition-transform text-white dark:text-rose-600 dark:group-hover/btn:text-white" aria-hidden="true"></i></a>
-                    </div>
-
-                    <div class="rounded-3xl p-6 border border-slate-200 dark:border-slate-800 bg-white/60 dark:bg-slate-900/60">
-                        <h3 class="font-display font-bold text-slate-900 dark:text-white mb-2 text-sm uppercase tracking-wide"><i class="fa-solid fa-hand-holding-heart text-rose-500 mr-2" aria-hidden="true"></i>Spendenkonto</h3>
-                        <p class="text-slate-700 dark:text-slate-400 text-xs leading-relaxed font-medium">
-                            Die Brücke – soziokulturelles Zentrum<br />
-                            IBAN <span class="font-mono font-bold text-slate-900 dark:text-white select-all">AT34 2081 5034 0288 7370</span><br />
-                            BIC <span class="font-mono font-bold text-slate-900 dark:text-white select-all">STSPAT2GXXX</span>
-                        </p>
+                        <a href="/join/mitgliedschaft" class="inline-flex items-center justify-center w-full bg-slate-900 hover:bg-rose-600 dark:bg-white dark:hover:bg-rose-500 dark:text-slate-950 dark:hover:text-white text-white font-black uppercase tracking-widest py-3 rounded-xl transition-all duration-300 text-xs shadow-lg group/btn relative z-10"><span>Mitglied werden</span><i class="fa-solid fa-arrow-right ml-2 group-hover/btn:translate-x-1 transition-transform text-white dark:text-rose-600 dark:group-hover/btn:text-white" aria-hidden="true"></i></a>
                     </div>
 
                     <div id="newsletter" class="scroll-mt-24"><NewsletterForm /></div>
