@@ -65,5 +65,10 @@ Monorepo: `frontend/` (Astro 5, SSR via `@astrojs/node` standalone, Tailwind) un
 
 ## Deploy
 - Kein Auto-Deploy aktiv. Am Server (m11, Benutzer `sysuser_1`, Repo `~/portal`): `~/portal/scripts/deploy.sh` (pull + `docker compose up -d --build` + Prüfung).
+- Vom Mac: `ssh m11 '~/portal/scripts/deploy.sh'` (`~/.ssh/config` Host m11 → 37.252.190.170, sysuser_1, `~/.ssh/id_ed25519_bruecke`).
+
+## Darkmode (seit 29.11.2026, Palette „Bordeaux-Nacht“)
+- Farben nur zentral in `frontend/src/styles/global.css` im `.dark`-Block: dort werden Tailwind-Variablen (`--color-white`, `--color-slate-*`, `--color-rose-*`, `--color-orange-500`) für den Darkmode umgestimmt. Keine festen Hex/rgba-Werte in `html.dark`-/`:global(.dark)`-Regeln – `var(--color-slate-900)` usw. verwenden.
+- Rote Knöpfe mit weißer Schrift: `bg-rose-500 dark:bg-rose-600`; dunkelrote Schrift (`text-rose-600/700`) braucht `dark:text-rose-400`. Kontraste WCAG AA vor Änderungen nachrechnen.
 - Vorbereitet: `.github/workflows/deploy.yml`, läuft erst mit Repo-Variable `DEPLOY_ENABLED=true` und Secrets `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_KEY`.
 - Container läuft mit `TZ=Europe/Vienna` (Directus-Zeiten sind Wiener Ortszeit ohne Zone; ohne TZ waren Kalender-Links 1 h daneben).
