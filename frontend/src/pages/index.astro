@@ -28,7 +28,7 @@ const getOptimizedImg = (id, w = 800) => {
     if (typeof id === 'object') id = id.id;
     if (id.startsWith('/')) return id; // lokales Bild aus public/
     if (id.startsWith('http')) return `${id}?auto=format&fit=crop&w=${w}&q=60`;
-    return `${ASSET_URL}/${id}?width=${w}&format=webp&quality=60`;
+    return `${ASSET_URL}/${id}?width=${w}&format=webp&quality=75`;
 };
 
 // 1. Daten laden

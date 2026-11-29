@@ -1,0 +1,11 @@
+---
+// Kleines Etikett „Freiwillige Spende“ / „Freier Eintritt“ für Event-Karten.
+import { entryInfo } from '../../lib/entry';
+const { event } = Astro.props;
+const info = entryInfo(event);
+---
+{info && (
+  <span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 dark:bg-emerald-900/30 dark:text-emerald-300 dark:border-emerald-800">
+    <i class={`fa-solid ${info.icon}`} aria-hidden="true"></i>{info.label}
+  </span>
+)}

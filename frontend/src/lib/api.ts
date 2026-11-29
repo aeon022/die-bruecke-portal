@@ -24,6 +24,12 @@ function cached<T>(key: string, fn: () => Promise<T>): Promise<T> {
   return p;
 }
 
+// is_highlight ist in Directus ein Checkbox-Feld (JSON-Liste, z. B. ["highlight"]); abgehakt kann [] gespeichert sein.
+export function isHighlightValue(v: any): boolean {
+  if (Array.isArray(v)) return v.length > 0;
+  return v === true || v === 'highlight' || v === 'true';
+}
+
 const statusFilter = import.meta.env.PROD
   ? { status: { _eq: 'published' } }
   : {};
@@ -65,7 +71,7 @@ async function loadEvents({ includePast = false } = {}) {
 
       return events.map((e: any) => ({
         ...e,
-        is_highlight: Boolean(e?.is_highlight),
+        is_highlight: isHighlightValue(e?.is_highlight),
         categories: e.categories || e.event_categories || [],
         event_categories: e.event_categories || e.categories || []
       }));
@@ -320,8 +326,7 @@ export async function getSidebarEvent(options?: {
 
     if (mode === 'highlight') {
        pool = pool.filter((e: any) => 
-         e.is_highlight === true || 
-         (Array.isArray(e.is_highlight) && e.is_highlight.includes('true'))
+         isHighlightValue(e.is_highlight)
        );
     }
 

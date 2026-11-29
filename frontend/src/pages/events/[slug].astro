@@ -10,6 +10,7 @@ import { eventDates } from '../../lib/recurrence';
 import { cleanHtml } from '../../lib/cleanHtml';
 import { seriesStyle } from '../../lib/series';
 import SeriesBadge from '../../components/events/SeriesBadge.astro';
+import { entryInfo } from '../../lib/entry';
 import EventMiniCard from '../../components/events/EventMiniCard.astro';
 
 // Video Player Import
@@ -61,6 +62,7 @@ const ticketRel = pretixLink ? 'noopener noreferrer' : undefined;
 
 // Optional: sold out
 const isSoldOut = ticketsLeft !== null && ticketsLeft <= 0;
+const entry = entryInfo(event);
 
 // --- WIEDERHOLUNGS-LOGIK (RRule) ---
 const dbStartDate = new Date(event.start_date);
@@ -356,10 +358,10 @@ const shareMail = 'mailto:?subject=' + encodeURIComponent(event.title + ' – Di
 
             {/* --- TICKETS & ACTIONS --- */}
             <div class="space-y-4">
-              {event.is_free_entry ? (
+              {entry ? (
                 <div class="w-full text-center rounded-2xl py-5 px-4 bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-800">
-                  <span class="flex items-center justify-center gap-2 font-bold text-lg text-emerald-800 dark:text-emerald-300"><i class="fa-solid fa-heart" aria-hidden="true"></i>Eintritt frei</span>
-                  <span class="block text-sm text-emerald-700 dark:text-emerald-400 mt-1">Freiwillige Spende vor Ort – keine Tickets nötig</span>
+                  <span class="flex items-center justify-center gap-2 font-bold text-lg text-emerald-800 dark:text-emerald-300"><i class={`fa-solid ${entry.icon}`} aria-hidden="true"></i>{entry.label}</span>
+                  <span class="block text-sm text-emerald-700 dark:text-emerald-400 mt-1">{entry.sub}</span>
                 </div>
               ) : (
               <a
@@ -497,7 +499,7 @@ const shareMail = 'mailto:?subject=' + encodeURIComponent(event.title + ' – Di
     </div>
     <a href={isSoldOut ? '/contact' : ticketUrl} target={isSoldOut ? undefined : ticketTarget} rel={isSoldOut ? undefined : ticketRel}
       class:list={['shrink-0 inline-flex items-center gap-2 px-5 py-3 rounded-xl font-bold text-sm', pretixLink && !isSoldOut ? 'bg-rose-600 text-white' : 'bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300']}>
-      <i class="fa-solid fa-ticket" aria-hidden="true"></i>{event.is_free_entry ? 'Eintritt frei' : isSoldOut ? 'Ausverkauft' : pretixLink ? 'Tickets' : 'Infos'}
+      <i class="fa-solid fa-ticket" aria-hidden="true"></i>{entry ? entry.label : isSoldOut ? 'Ausverkauft' : pretixLink ? 'Tickets' : 'Infos'}
     </a>
   </div>
 

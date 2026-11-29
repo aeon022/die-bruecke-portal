@@ -12,8 +12,8 @@ interface Props {
 const { highlightEvent, upcomingEvents, weekEvents = [] } = Astro.props;
 const ASSET_URL = 'https://api.diebruecke.social/assets'; 
 
-// PERF: Qualität auf 60 runter (reicht völlig für Web), WebP erzwingen
-const getImg = (id: string, width: number) => `${ASSET_URL}/${id}?width=${width}&format=webp&quality=60`;
+// Qualität 75 + größere srcset-Stufen für Retina (29.11.2026: Fotos wirkten pixelig), WebP erzwingen
+const getImg = (id: string, width: number) => `${ASSET_URL}/${id}?width=${width}&format=webp&quality=75`;
 
 // PERF: Helper für srcsets
 const getSrcset = (id: string, widths: number[]) => {
@@ -76,7 +76,7 @@ const ICON_LAYER_GROUP = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 5
                     {highlightEvent.image && (
                         <img 
                             src={getImg(highlightEvent.image, 800)} 
-                            srcset={getSrcset(highlightEvent.image, [600, 800, 1200])}
+                            srcset={getSrcset(highlightEvent.image, [600, 800, 1200, 1600])}
                             sizes="(max-width: 768px) 95vw, (max-width: 1200px) 50vw, 800px"
                             class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:scale-105 transition duration-1000" 
                             alt={highlightEvent.title} 
@@ -109,7 +109,7 @@ const ICON_LAYER_GROUP = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 5
                         /* Optimized Sizes: Auf Mobile ist die Card fast Full-Width */
                         <img 
                             src={getImg(event.image, 600)} 
-                            srcset={getSrcset(event.image, [400, 600])}
+                            srcset={getSrcset(event.image, [400, 600, 800, 1200])}
                             sizes="(max-width: 768px) 90vw, 25vw"
                             class="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:scale-105 transition duration-1000" 
                             alt="" 

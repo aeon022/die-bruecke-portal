@@ -1,6 +1,7 @@
 ---
 import EventImage from './events/EventImage.astro';
 import SeriesBadge from './events/SeriesBadge.astro';
+import EntryBadge from './events/EntryBadge.astro';
 import { cleanText, formatEventDate } from '../lib/utils';
 
 const { events, categories } = Astro.props;
@@ -139,6 +140,7 @@ for (const e of events) {
                             {/* Categories */}
                             <div class="flex gap-2 mb-5 flex-wrap">
                                 <SeriesBadge series={event.series} />
+                                <EntryBadge event={event} />
                                 {event._catString ? event._catString.split(',').map((catName: string) => (
                                     <span class={`text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-lg border
                                         ${isHighlight 
