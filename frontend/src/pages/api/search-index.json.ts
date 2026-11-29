@@ -1,3 +1,4 @@
+import { plainText } from '../../lib/text';
 // Suche Index API Route; generiert einen Suchindex aus verschiedenen Directus-Kollektionen. Bleibt dynamisch, um aktuelle Daten zu gewährleisten. Im Cache für 60 Minuten.
 import { directus } from '../../lib/directus';
 import { readItems } from '@directus/sdk';
@@ -60,7 +61,7 @@ export async function GET() {
         title: e.start_date ? `${e.title} · ${new Date(e.start_date).toLocaleDateString('de-AT', { day: '2-digit', month: '2-digit', year: 'numeric' })}` : e.title,
         url: `/events/${e.slug}`,
         type: 'Event',
-        desc: e.description?.replace(/<[^>]*>/g, '').substring(0, 100)
+        desc: plainText(e.description).substring(0, 100)
       })),
       ...projects.map((p: any) => ({
         title: p.title,

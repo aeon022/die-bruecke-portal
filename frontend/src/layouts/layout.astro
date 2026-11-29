@@ -18,6 +18,9 @@ const {
   image, // Image Prop kann jetzt leer sein, Fallback wird unten behandelt
   leicht = false // true = Seite hat Inhalte in einfacher Sprache (.show-on-ll / .hide-on-ll)
 } = Astro.props;
+import { plainText } from '../lib/text';
+// Meta-Beschreibung immer als reiner Text (Entities dekodiert, Tags raus)
+const metaDescription = plainText(description);
 
 // Marke nur anhängen, wenn die Seite sie nicht schon im Titel hat
 const fullTitle = !title ? 'Die Brücke – soziokulturelles Zentrum Graz' : /Brücke/.test(title) ? title : `${title} – Die Brücke`;
@@ -45,14 +48,14 @@ const socialImage = image
 
     {/* --- SEO & OPEN GRAPH UPDATE --- */}
     <title>{fullTitle}</title>   
-    <meta name="description" content={description} />
+    <meta name="description" content={metaDescription} />
     <link rel="canonical" href={canonicalURL} />
 
     {/* Standard Open Graph (Facebook, LinkedIn, WhatsApp) */}
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:title" content={fullTitle} />
-    <meta property="og:description" content={description} />
+    <meta property="og:description" content={metaDescription} />
     <meta property="og:image" content={socialImage} />
     <meta property="og:site_name" content="Die Brücke Graz" />
     <meta property="og:locale" content="de_AT" />
@@ -61,7 +64,7 @@ const socialImage = image
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:url" content={canonicalURL} />
     <meta name="twitter:title" content={fullTitle} />
-    <meta name="twitter:description" content={description} />
+    <meta name="twitter:description" content={metaDescription} />
     <meta name="twitter:image" content={socialImage} />
     
     {/* --- PERFORMANCE OPTIMIERUNGEN --- */}

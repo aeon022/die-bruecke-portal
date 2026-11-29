@@ -5,7 +5,8 @@ const { title } = Astro.props;
 ---
 <section class="show-on-ll px-6 sm:px-10 py-14 md:py-20">
     <div class="max-w-3xl mx-auto einfach">
-        {title && <h1 class="text-4xl md:text-5xl font-display font-black text-slate-900 dark:text-white mb-8">{title}</h1>}
+        {/* Kein echtes <h1>: der Block ist nur bei „Einfache Sprache“ sichtbar, die Seite hat schon ein h1. role/aria-level → Screenreader erkennen ihn trotzdem als Hauptüberschrift. */}
+        {title && <p role="heading" aria-level="1" class="text-4xl md:text-5xl font-display font-black text-slate-900 dark:text-white mb-8">{title}</p>}
         <slot />
     </div>
 </section>
