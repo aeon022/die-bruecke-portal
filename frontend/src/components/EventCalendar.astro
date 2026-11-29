@@ -31,7 +31,8 @@ for (const e of events) {
 <nav aria-label="Veranstaltungsfilter" class="sticky top-28 z-30 transition-all pointer-events-none mb-12">
     <div class="pointer-events-auto w-full">
         <div id="filter-container" class="filter-bar-container bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl border-y sm:border border-slate-200/60 dark:border-white/5 py-3 px-4 sm:p-2 sm:rounded-2xl shadow-xl shadow-slate-200/10 dark:shadow-black/40 flex flex-col gap-2 transition-all duration-500">
-            <div class="flex flex-nowrap gap-2 sm:gap-3 overflow-x-auto hide-scrollbar snap-x snap-mandatory p-1 scroll-fade">
+            <div class="flex items-center gap-2">
+            <div class="flex flex-1 min-w-0 flex-nowrap gap-2 sm:gap-3 overflow-x-auto hide-scrollbar snap-x snap-mandatory p-1 scroll-fade">
             
             <button class="filter-btn active cursor-pointer flex-shrink-0 snap-center px-5 py-2.5 rounded-xl text-xs font-bold uppercase tracking-widest transition-all duration-300 hover:scale-105 active:scale-95 shadow-md bg-slate-900 text-white dark:bg-white dark:text-slate-900 whitespace-nowrap focus:outline-none focus-visible:ring-2 focus-visible:ring-rose-500" 
                     data-category="all" aria-pressed="true">
@@ -58,7 +59,14 @@ for (const e of events) {
  
             </div>
             {seriesList.length > 0 && (
-            <div class="flex flex-nowrap lg:flex-wrap gap-1 sm:gap-2 overflow-x-auto lg:overflow-visible hide-scrollbar snap-x snap-mandatory scroll-fade border-t border-slate-200/60 dark:border-white/5 p-1 pt-2" role="group" aria-label="Serien">
+                <button type="button" id="series-toggle" class="flex-shrink-0 inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold uppercase tracking-widest text-slate-600 dark:text-slate-300 ring-1 ring-slate-200 dark:ring-white/10 hover:bg-slate-100 dark:hover:bg-slate-800 whitespace-nowrap focus:outline-none focus-visible:ring-2 focus-visible:ring-rose-500 cursor-pointer"
+                        aria-expanded="false" aria-controls="series-row">
+                    Serien <span id="series-active-dot" class="hidden w-2 h-2 rounded-full bg-rose-500" aria-hidden="true"></span><i class="fa-solid fa-chevron-down text-[10px] transition-transform" aria-hidden="true"></i>
+                </button>
+            )}
+            </div>
+            {seriesList.length > 0 && (
+            <div id="series-row" hidden class="flex flex-nowrap lg:flex-wrap gap-1 sm:gap-2 overflow-x-auto lg:overflow-visible hide-scrollbar snap-x snap-mandatory scroll-fade border-t border-slate-200/60 dark:border-white/5 p-1 pt-2" role="group" aria-label="Serien">
                 <a href="/serien" class="flex-shrink-0 self-center pl-2 pr-1 text-[10px] font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 hover:text-rose-600" title="Alle Serien im Überblick">Serien</a>
             {seriesList.map((s: any) => (
                 <button class="filter-btn cursor-pointer flex-shrink-0 snap-center px-3.5 py-2 rounded-xl text-xs font-bold tracking-wide transition-all duration-300 hover:scale-105 active:scale-95 bg-transparent text-slate-500 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white whitespace-nowrap focus:outline-none focus-visible:ring-2 focus-visible:ring-rose-500"
@@ -372,7 +380,22 @@ for (const e of events) {
             }, toShow.length * 40 + 300);
         });
 
+        // Serien-Zeile ein-/ausklappen (Filterleiste kompakter, 29.11.2026)
+        const seriesToggle = document.getElementById('series-toggle');
+        const seriesRow = document.getElementById('series-row');
+        const setSeriesOpen = (open: boolean) => {
+            if (!seriesRow || !seriesToggle) return;
+            seriesRow.hidden = !open;
+            seriesToggle.setAttribute('aria-expanded', String(open));
+            seriesToggle.querySelector('.fa-chevron-down')?.classList.toggle('rotate-180', open);
+        };
+        seriesToggle?.addEventListener('click', (e) => { e.stopPropagation(); setSeriesOpen(seriesRow?.hidden ?? false); });
+        filterContainer.addEventListener('click', () => {
+            setTimeout(() => document.getElementById('series-active-dot')?.classList.toggle('hidden', !filterContainer.querySelector('[data-series][aria-pressed="true"]')), 0);
+        });
+
         const params = new URLSearchParams(location.search);
+        if (params.get('serie')) setSeriesOpen(true);
         const presets = [
             params.get('kategorie') && filterContainer.querySelector(`[data-category="${CSS.escape(params.get('kategorie') || '')}"]`),
             params.get('serie') && filterContainer.querySelector(`[data-series="${CSS.escape(params.get('serie') || '')}"]`),

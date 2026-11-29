@@ -120,12 +120,12 @@ const FRAGEN = [
   {erlebnisse.length > 0 && (
     <section class="px-6 py-16 bg-slate-50 dark:bg-slate-950 transition-colors duration-500">
       <div class="max-w-6xl mx-auto">
-        <p class="text-xs font-black uppercase tracking-widest text-rose-600 dark:text-rose-400 mb-3">Was man damit erleben kann</p>
+        <p class="text-xs font-black uppercase tracking-widest text-rose-700 dark:text-rose-400 mb-3">Was man damit erleben kann</p>
         <h2 class="text-3xl md:text-5xl font-display font-black text-slate-900 dark:text-white mb-10">Demnächst in der Brücke</h2>
         <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {erlebnisse.map((e) => <EventMiniCard event={e} />)}
         </div>
-        <a href="/events" class="inline-flex items-center gap-2 mt-8 font-bold text-rose-600 dark:text-rose-400 hover:underline">Alle Veranstaltungen <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        <a href="/events" class="inline-flex items-center gap-2 mt-8 font-bold text-rose-700 dark:text-rose-400 hover:underline">Alle Veranstaltungen <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
       </div>
     </section>
   )}
@@ -172,7 +172,7 @@ const FRAGEN = [
     <main class="relative z-10 max-w-4xl mx-auto w-full text-center">
       
       {/* Badge */}
-      <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-500 mb-8 animate-bounce">
+      <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-700 dark:text-rose-400 mb-8 animate-bounce">
         <span class="w-2 h-2 rounded-full bg-rose-500"></span>
         <span class="text-[10px] font-black uppercase tracking-[0.2em]">Work in Progress</span>
       </div>

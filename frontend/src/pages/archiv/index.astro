@@ -152,13 +152,13 @@ const randomItem = processedItems.length > 0
                         
                         {/* Alle Jahre */}
                         <button class="time-btn active group cursor-pointer flex items-center justify-center px-5 py-3 rounded-full transition-all duration-300 bg-slate-50 dark:bg-slate-900 hover:bg-rose-50 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800 hover:border-rose-200 hover:-translate-y-0.5" data-time="all">
-                            <span class="text-xs font-bold uppercase tracking-wider text-slate-500 group-[.active]:text-rose-600 transition-colors">Alle Jahre</span>
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-600 group-[.active]:text-rose-700 transition-colors">Alle Jahre</span>
                         </button>
 
                         {/* Epochen Buttons */}
                         {epochFilters.map(cat => (
                             <button class="time-btn group cursor-pointer flex items-center justify-center px-5 py-3 rounded-full transition-all duration-300 bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800 border border-transparent hover:border-slate-200 dark:hover:border-slate-700 hover:-translate-y-0.5" data-time={cat.key}>
-                                <span class="text-xs font-bold uppercase tracking-wider text-slate-400 group-hover:text-slate-900 dark:group-hover:text-white group-[.active]:text-rose-500 transition-colors mr-2">{cat.label}</span>
+                                <span class="text-xs font-bold uppercase tracking-wider text-slate-600 group-hover:text-slate-900 dark:group-hover:text-white group-[.active]:text-rose-500 transition-colors mr-2">{cat.label}</span>
                                 <span class="text-[10px] text-slate-300 font-mono group-[.active]:text-rose-400/60">{cat.range}</span>
                             </button>
                         ))}
@@ -173,15 +173,15 @@ const randomItem = processedItems.length > 0
 
                         {/* Alle Arten */}
                         <button class="type-btn active group cursor-pointer flex items-center gap-2 px-4 py-2.5 rounded-xl transition-all duration-300 hover:bg-white dark:hover:bg-slate-800 border border-transparent hover:border-slate-200 dark:hover:border-slate-700 hover:shadow-sm" data-type="all">
-                            <i class="fa-solid fa-layer-group text-slate-400 group-[.active]:text-rose-600 text-xs"></i>
-                            <span class="text-[10px] font-bold uppercase tracking-wider text-slate-500 group-[.active]:text-rose-600 transition-colors">Alle Arten</span>
+                            <i class="fa-solid fa-layer-group text-slate-400 group-[.active]:text-rose-700 text-xs"></i>
+                            <span class="text-[10px] font-bold uppercase tracking-wider text-slate-500 group-[.active]:text-rose-700 transition-colors">Alle Arten</span>
                         </button>
 
                         {/* Typen Buttons */}
                         {typeFilters.map(type => (
                             <button class="type-btn group cursor-pointer flex items-center gap-2 px-4 py-2.5 rounded-xl transition-all duration-300 hover:bg-white dark:hover:bg-slate-800 border border-transparent hover:border-slate-200 dark:hover:border-slate-700 hover:shadow-sm" data-type={type.key}>
                                 <i class={`fa-solid ${type.icon} text-slate-300 group-hover:text-rose-500 group-[.active]:text-rose-500 text-xs transition-colors`}></i>
-                                <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400 group-hover:text-slate-900 dark:group-hover:text-white group-[.active]:text-rose-600 transition-colors">{type.label}</span>
+                                <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400 group-hover:text-slate-900 dark:group-hover:text-white group-[.active]:text-rose-700 transition-colors">{type.label}</span>
                             </button>
                         ))}
                     </div>

@@ -48,7 +48,7 @@ const seoImage = "/images/stock/unsplash-1511671782779.jpg"; // Das Bild aus der
 
             <div class="max-w-7xl mx-auto relative z-10">
                 <div class="mb-16">
-                    <a href="/" class="inline-flex items-center text-slate-400 hover:text-rose-500 font-bold transition-colors group text-xs uppercase tracking-[0.2em]">
+                    <a href="/" class="inline-flex items-center text-slate-600 hover:text-rose-500 font-bold transition-colors group text-xs uppercase tracking-[0.2em]">
                         <i class="fa-solid fa-chevron-left mr-2 group-hover:-translate-x-1 transition-transform"></i>
                         Zurück
                     </a>
@@ -91,7 +91,25 @@ const seoImage = "/images/stock/unsplash-1511671782779.jpg"; // Das Bild aus der
         <section class="px-6 sm:px-10 py-24 bg-white dark:bg-slate-900 transition-colors duration-500">
             <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                 
-                {/* 1. Die Crew */}
+                {/* 1. Mitgliedschaft – nach vorne (Nutzer 29.11.2026) */}
+                <div class="reveal group relative flex flex-col bg-slate-50 dark:bg-slate-800/50 rounded-[40px] p-10 border border-slate-100 dark:border-slate-800 hover:shadow-2xl transition-all duration-500" style="transition-delay: 200ms;">
+                    <div class="w-14 h-14 rounded-2xl bg-white dark:bg-slate-700 flex items-center justify-center text-emerald-500 text-xl mb-8 shadow-sm group-hover:bg-emerald-500 group-hover:text-white transition-all">
+                        <i class="fa-solid fa-id-card"></i>
+                    </div>
+                    <h3 class="text-2xl font-display font-bold text-slate-900 dark:text-white mb-4 tracking-tight">Mitgliedschaft</h3>
+                    <p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-6 font-medium">Werde Teil des Kern-Teams. Mit deinem Beitrag sicherst du unsere radikale Unabhängigkeit seit 1983.</p>
+                    <div class="mb-6">
+                        <span class="text-xs font-bold uppercase tracking-widest text-slate-600 block">Jahresmitgliedschaft ab</span>
+                        <span class="text-5xl font-display font-black text-emerald-600 dark:text-emerald-400 tracking-tight">39 €</span>
+                        <span class="text-xs font-bold text-emerald-600 dark:text-emerald-400 block mt-2">Vorteilspreis auf alle Tickets</span>
+                    </div>
+                    <a href="/join/mitgliedschaft" class="mt-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-emerald-500 text-white rounded-full font-bold text-sm hover:bg-emerald-600 transition-all shadow-lg shadow-emerald-500/20">
+                        Jetzt Mitglied werden
+                        <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+
+                {/* 2. Die Crew */}
                 <div class="reveal group flex flex-col bg-slate-50 dark:bg-slate-800/50 rounded-[40px] p-10 border border-slate-100 dark:border-slate-800 hover:shadow-2xl transition-all duration-500">
                     <div class="w-14 h-14 rounded-2xl bg-white dark:bg-slate-700 flex items-center justify-center text-rose-500 text-xl mb-8 shadow-sm group-hover:bg-rose-500 group-hover:text-white transition-all">
                         <i class="fa-solid fa-bolt-lightning"></i>
@@ -105,7 +123,7 @@ const seoImage = "/images/stock/unsplash-1511671782779.jpg"; // Das Bild aus der
                     </a>
                 </div>
 
-                {/* 2. Praktikum */}
+                {/* 3. Praktikum */}
                 <div class="reveal group flex flex-col bg-slate-50 dark:bg-slate-800/50 rounded-[40px] p-10 border border-slate-100 dark:border-slate-800 hover:shadow-2xl transition-all duration-500" style="transition-delay: 100ms;">
                     <div class="w-14 h-14 rounded-2xl bg-white dark:bg-slate-700 flex items-center justify-center text-indigo-500 text-xl mb-8 shadow-sm group-hover:bg-indigo-500 group-hover:text-white transition-all">
                         <i class="fa-solid fa-graduation-cap"></i>
@@ -115,24 +133,6 @@ const seoImage = "/images/stock/unsplash-1511671782779.jpg"; // Das Bild aus der
                     <span class="text-xs font-bold text-indigo-500 dark:text-indigo-400 mb-6">Pionier-Erfahrung inklusive</span>
                     <a href="mailto:office@diebruecke.cc?subject=Praktikum" class="mt-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-indigo-500 text-white rounded-full font-bold text-sm hover:bg-indigo-600 transition-all shadow-lg shadow-indigo-500/20">
                         Jetzt bewerben
-                        <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
-                    </a>
-                </div>
-
-                {/* 3. Mitgliedschaft */}
-                <div class="reveal group relative flex flex-col bg-slate-50 dark:bg-slate-800/50 rounded-[40px] p-10 border border-slate-100 dark:border-slate-800 hover:shadow-2xl transition-all duration-500" style="transition-delay: 200ms;">
-                    <div class="w-14 h-14 rounded-2xl bg-white dark:bg-slate-700 flex items-center justify-center text-emerald-500 text-xl mb-8 shadow-sm group-hover:bg-emerald-500 group-hover:text-white transition-all">
-                        <i class="fa-solid fa-id-card"></i>
-                    </div>
-                    <h3 class="text-2xl font-display font-bold text-slate-900 dark:text-white mb-4 tracking-tight">Mitgliedschaft</h3>
-                    <p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-6 font-medium">Werde Teil des Kern-Teams. Mit deinem Beitrag sicherst du unsere radikale Unabhängigkeit seit 1983.</p>
-                    <div class="mb-6">
-                        <span class="text-xs font-bold uppercase tracking-widest text-slate-400 block">Jahresmitgliedschaft ab</span>
-                        <span class="text-5xl font-display font-black text-emerald-600 dark:text-emerald-400 tracking-tight">39 €</span>
-                        <span class="text-xs font-bold text-emerald-600 dark:text-emerald-400 block mt-2">Vorteilspreis auf alle Tickets</span>
-                    </div>
-                    <a href="/join/mitgliedschaft" class="mt-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-emerald-500 text-white rounded-full font-bold text-sm hover:bg-emerald-600 transition-all shadow-lg shadow-emerald-500/20">
-                        Mehr erfahren
                         <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
                     </a>
                 </div>
