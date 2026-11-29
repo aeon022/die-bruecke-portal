@@ -4,8 +4,9 @@
 /* --- 1. CONFIG --- */
 @theme {
   /* WICHTIG: Die Namen müssen exakt so heißen wie in den Fontsource-Paketen */
-  --font-heading: 'Sora Variable', sans-serif;
-  --font-sans: 'Inter Variable', sans-serif;
+  /* Nur zwei Hausschriften (29.11.2026): Outfit für Überschriften, Plus Jakarta Sans für Text */
+  --font-heading: 'Outfit Variable', sans-serif;
+  --font-sans: 'Plus Jakarta Sans Variable', sans-serif;
   --font-display: 'Outfit Variable', sans-serif;
   --font-body: 'Plus Jakarta Sans Variable', sans-serif;
 }
@@ -76,10 +77,6 @@ body {
 /* In src/styles/global.css */
 
 @layer base {
-  @font-face {
-    font-family: 'Inter Variable';
-    font-display: swap; /* WICHTIG */
-  }
   @font-face {
     font-family: 'Outfit Variable';
     font-display: swap; /* WICHTIG */
