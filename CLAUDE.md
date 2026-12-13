@@ -84,3 +84,7 @@ Monorepo: `frontend/` (Astro 5, SSR via `@astrojs/node` standalone, Tailwind) un
 - Rote Knöpfe mit weißer Schrift: `bg-rose-500 dark:bg-rose-600`; dunkelrote Schrift (`text-rose-600/700`) braucht `dark:text-rose-400`. Kontraste WCAG AA vor Änderungen nachrechnen.
 - Vorbereitet: `.github/workflows/deploy.yml`, läuft erst mit Repo-Variable `DEPLOY_ENABLED=true` und Secrets `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_KEY`.
 - Container läuft mit `TZ=Europe/Vienna` (Directus-Zeiten sind Wiener Ortszeit ohne Zone; ohne TZ waren Kalender-Links 1 h daneben).
+
+## Presse (13.12.2026)
+- Seite `/presse` (`frontend/src/pages/presse.astro`): Liste `aussendungen` oben im File (neue Aussendung = Zeile mit Brevo-shareLink oben einfügen), Bildmaterial-Link (SharePoint), Logos in `public/presse/` (SVG + PNG), Kurzporträt, Kontakt. Verlinkt in Footer, Command Palette, Sitemap.
+- Startseite: Wochenstreifen zeigt in Wochen ohne Abende „Diese Woche Pause“ mit nächstem Abend und FreiZeichen-Link (`WeekStrip.astro`, Prop `next`).

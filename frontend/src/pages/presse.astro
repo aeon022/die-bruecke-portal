@@ -1,0 +1,93 @@
+---
+import MainLayout from '../layouts/layout.astro';
+
+// Neue Aussendung: oben in die Liste eintragen (Brevo-Link „Im Browser anzeigen“ = shareLink der Kampagne).
+const aussendungen = [
+    // shortcut: Benefiz 13.12. (Brevo #57) nachtragen, sobald Brevo den shareLink liefert
+    { datum: '12.11.2026', titel: 'Saiten, Stimmen, Geschichten: November und Dezember', href: 'http://sh1.sendinblue.com/7v0xf203x4c.html' },
+];
+// Bildmaterial (Fotos in Druckqualität, mit Credits im Dateinamen) – derselbe Ordner wie in den Aussendungen
+const bildmaterial = 'https://brueckegraz-my.sharepoint.com/:f:/g/personal/gerwin_weiher_diebruecke_cc/IgC3F2Ak9TrdRYqjSBrQXP3qAYj1NJkMid2Fm2WwH1_WrVs?e=cxweyu';
+const portrait = 'Seit 1983 steht das soziokulturelle Zentrum »Die Brücke« in Graz für eine Kulturarbeit, die soziale Teilhabe und künstlerischen Anspruch nicht als Gegensätze begreift. Unabhängig, weitgehend ehrenamtlich getragen und barrierefrei im Denken wie im Raum, bietet das Haus Platz für Konzerte, gesellschaftliche Debatten und unbürokratische Begegnung mitten in der Stadt.';
+const btn = 'inline-flex items-center justify-center gap-3 px-6 py-3 whitespace-nowrap rounded-full font-bold transition-colors';
+---
+
+<MainLayout title="Presse" description="Pressebereich der Brücke Graz: Aussendungen, Bildmaterial in Druckqualität, Logos, Kurzporträt und Pressekontakt.">
+    <div class="px-4 md:px-6 pb-16 md:pb-24">
+
+        <section class="relative z-10 px-6 sm:px-10 pt-20 pb-20 bg-white dark:bg-slate-900 rounded-t-[48px] md:rounded-t-[64px] transition-colors duration-500">
+            <div class="max-w-5xl mx-auto">
+                <h1 class="text-5xl md:text-7xl font-display font-black tracking-tight leading-[0.95] mb-8 text-transparent bg-clip-text bg-gradient-to-br from-rose-500 via-rose-600 to-indigo-700">Presse</h1>
+                <p class="text-lg md:text-xl text-slate-600 dark:text-slate-400 leading-relaxed font-medium max-w-2xl mb-10">
+                    Aussendungen, Fotos in Druckqualität und Logos zum Herunterladen. Interviewwünsche, Akkreditierung und weitere Bilder gerne auf Anfrage.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href={bildmaterial} target="_blank" rel="noopener" class={`${btn} bg-rose-600 hover:bg-slate-900 text-white`}>
+                        <i class="fa-solid fa-images" aria-hidden="true"></i> Bildmaterial
+                    </a>
+                    <a href="mailto:office@diebruecke.cc?subject=Presseanfrage" class={`${btn} bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-900 dark:text-white`}>
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i> Presseanfrage
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="px-6 sm:px-10 py-16 bg-slate-50 dark:bg-slate-950 transition-colors duration-500">
+            <div class="max-w-5xl mx-auto grid lg:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-3xl font-display font-black text-slate-900 dark:text-white mb-6">Aussendungen</h2>
+                    <ul class="space-y-3">
+                        {aussendungen.map((a) => (
+                            <li>
+                                <a href={a.href} target="_blank" rel="noopener" class="flex gap-4 items-baseline bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 hover:border-rose-400 transition-colors group">
+                                    <span class="text-sm font-bold text-rose-600 dark:text-rose-400 shrink-0 tabular-nums">{a.datum}</span>
+                                    <span class="font-display font-bold text-slate-900 dark:text-white group-hover:text-rose-600 dark:group-hover:text-rose-400">{a.titel}</span>
+                                </a>
+                            </li>
+                        ))}
+                    </ul>
+                    <p class="mt-4 text-sm text-slate-500 dark:text-slate-400">Aussendungen per E-Mail bekommen? Kurze Nachricht an <a href="mailto:office@diebruecke.cc?subject=Presseverteiler" class="font-bold text-rose-600 dark:text-rose-400 hover:underline">office@diebruecke.cc</a>.</p>
+                </div>
+                <div>
+                    <h2 class="text-3xl font-display font-black text-slate-900 dark:text-white mb-6">Kurzporträt</h2>
+                    <p class="text-slate-700 dark:text-slate-300 leading-relaxed bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800">{portrait}</p>
+                    <dl class="mt-6 grid grid-cols-[auto_1fr] gap-x-6 gap-y-2 text-sm">
+                        <dt class="font-bold text-slate-900 dark:text-white">Gegründet</dt><dd class="text-slate-600 dark:text-slate-400">1983</dd>
+                        <dt class="font-bold text-slate-900 dark:text-white">Adresse</dt><dd class="text-slate-600 dark:text-slate-400">Grabenstraße 39a, 8010 Graz</dd>
+                        <dt class="font-bold text-slate-900 dark:text-white">Zugang</dt><dd class="text-slate-600 dark:text-slate-400">ebenerdig, rollstuhlgerechtes WC</dd>
+                        <dt class="font-bold text-slate-900 dark:text-white">Programm</dt><dd><a href="/events" class="text-rose-600 dark:text-rose-400 hover:underline">diebruecke.social/events</a></dd>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <section class="px-6 sm:px-10 py-16 bg-white dark:bg-slate-900 rounded-b-[48px] md:rounded-b-[64px] transition-colors duration-500">
+            <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-3xl font-display font-black text-slate-900 dark:text-white mb-6">Logos</h2>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white p-6 flex flex-col items-center gap-4">
+                            <img src="/presse/Bruecke-Logo.svg" alt="Logo Die Brücke, dunkel" class="h-16 w-auto" loading="lazy" />
+                            <span class="text-sm"><a href="/presse/Bruecke-Logo.svg" download class="font-bold text-rose-600 hover:underline">SVG</a> · <a href="/presse/Bruecke-Logo.png" download class="font-bold text-rose-600 hover:underline">PNG</a></span>
+                        </div>
+                        <div class="rounded-2xl bg-rose-600 p-6 flex flex-col items-center gap-4">
+                            <img src="/presse/Bruecke-Logo-weiss.svg" alt="Logo Die Brücke, weiß" class="h-16 w-auto" loading="lazy" />
+                            <span class="text-sm text-white"><a href="/presse/Bruecke-Logo-weiss.svg" download class="font-bold underline">SVG</a> · <a href="/presse/Bruecke-Logo-weiss.png" download class="font-bold underline">PNG</a></span>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-3xl font-display font-black text-slate-900 dark:text-white mb-6">Pressekontakt</h2>
+                    <p class="text-slate-700 dark:text-slate-300 leading-relaxed">
+                        <strong class="text-slate-900 dark:text-white">Die Brücke – soziokulturelles Zentrum</strong><br />
+                        E-Mail: <a href="mailto:office@diebruecke.cc" class="text-rose-600 dark:text-rose-400 hover:underline">office@diebruecke.cc</a><br />
+                        Telefon: <a href="tel:+43316672248" class="hover:underline">0316 67 22 48</a><br /><br />
+                        <strong class="text-slate-900 dark:text-white">Obmann Gerwin Weiher</strong><br />
+                        Mobil: <a href="tel:+436605672361" class="hover:underline">0660 567 23 61</a><br />
+                        E-Mail: <a href="mailto:gerwin.weiher@diebruecke.cc" class="text-rose-600 dark:text-rose-400 hover:underline">gerwin.weiher@diebruecke.cc</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </div>
+</MainLayout>

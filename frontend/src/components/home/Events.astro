@@ -11,6 +11,8 @@ interface Props {
 
 const { highlightEvent, upcomingEvents, weekEvents = [] } = Astro.props;
 const ASSET_URL = 'https://api.diebruecke.social/assets'; 
+// Nächster Abend für den Pausen-Hinweis im Wochenstreifen
+const nextEvent = [highlightEvent, ...upcomingEvents].filter((e) => e?._displayDate).sort((a, b) => +new Date(a._displayDate) - +new Date(b._displayDate))[0] ?? null;
 
 // Qualität 75 + größere srcset-Stufen für Retina (29.11.2026: Fotos wirkten pixelig), WebP erzwingen
 const getImg = (id: string, width: number) => `${ASSET_URL}/${id}?width=${width}&format=webp&quality=75`;
@@ -135,7 +137,7 @@ const ICON_LAYER_GROUP = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 5
 
         {/* Darunter: „Diese Woche“ und der Weg zum ganzen Kalender */}
         <div class="mt-6 flex flex-col lg:flex-row gap-6 items-stretch">
-            <div class="flex-1 min-w-0"><WeekStrip events={weekEvents} /></div>
+            <div class="flex-1 min-w-0"><WeekStrip events={weekEvents} next={nextEvent} /></div>
             <a href="/events" class="shrink-0 lg:w-[calc((100%-4.5rem)/4)] bg-rose-600 rounded-[32px] px-8 py-6 flex items-center justify-center text-white group hover:bg-slate-900 transition-all shadow-lg border border-transparent dark:border-slate-700">
                 <span class="flex items-center gap-4 text-left">
                     <Fragment set:html={ICON_LAYER_GROUP} />

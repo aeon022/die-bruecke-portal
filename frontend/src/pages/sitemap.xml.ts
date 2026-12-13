@@ -33,6 +33,7 @@ export async function GET() {
         { path: '/join', priority: 0.6 },
         { path: '/shop', priority: 0.7 },
         { path: '/zeitung', priority: 0.6 },
+        { path: '/presse', priority: 0.4 },
         { path: '/freizeichen', priority: 0.6 },
         { path: '/impressum', priority: 0.1 },
         { path: '/datenschutz', priority: 0.1 },
