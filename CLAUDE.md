@@ -35,7 +35,7 @@ Monorepo: `frontend/` (Astro 5, SSR via `@astrojs/node` standalone, Tailwind) un
 - Fotofreigaben laut Checkliste im OneDrive-Ordner nachziehen (Repo öffentlich, PDF enthält Fotos).
 - Anmeldeformular auf /freizeichen → `api/freizeichen-anmeldung.ts` → Directus `inbox` (Flow „Kontaktformular → E-Mail“ an office@). Termine aus `src/data/freizeichen/programm.json` über `lib/freizeichen.ts` (nur kommende, Server prüft Termin-IDs). Neues Heft: programm.json tauschen, `JAHR`/`MON` in lib/freizeichen.ts prüfen.
 - Audio: „Alles anhören“ spielt Kapitel nacheinander, Media Session (Sperrbildschirm). Kalender-Knopf = `webcal://`.
-- Freizeitassistenz-Seite: `services.program_file` (Directus) zeigt seit 13.12.2026 auf das FreiZeichen-PDF.
+- Freizeitassistenz-Seite: `services.program_file` (Directus) = aktueller Folder Okt–Jän; zusätzlich FreiZeichen-Box (fest im Template für Slug freizeitassistenz). Ab Februar: program_file aufs FreiZeichen-PDF (Directus-Datei a5c9bc0f…) umstellen, Box entfernen.
 
 ## Web-App-Manifest (13.12.2026)
 - `public/manifest.webmanifest`, Icons `public/icons/` (weißes Logo 2027 auf #ec003f), eingebunden in `layout.astro`.
