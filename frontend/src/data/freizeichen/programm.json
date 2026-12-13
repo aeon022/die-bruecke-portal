@@ -1,0 +1,823 @@
+[
+ {
+  "kind": "oh",
+  "day": "04",
+  "mon": "Februar",
+  "wd": "DONNERSTAG",
+  "zeit": "17:00–20:00",
+  "title": "Faschings-Obstclowns",
+  "ort": "Brücke",
+  "text": "Wir zaubern lustige Clowngesichter aus Obst, bunte Obstspieße und Joghurt-Dips – Faschingsspaß ohne Fett!",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "gratis · Material € 4",
+  "icons": [
+   "kochen"
+  ]
+ },
+ {
+  "kind": "fr",
+  "day": "05",
+  "mon": "Februar",
+  "wd": "FREITAG",
+  "zeit": "14:00–18:00",
+  "title": "Kostüm-Werkstatt für den Faschingsumzug",
+  "ort": "Brücke",
+  "text": "Wir basteln Masken, Hüte und Kostüme für den großen Umzug am Faschingsdienstag.",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "€ 5 + Regie",
+  "icons": []
+ },
+ {
+  "kind": "sa",
+  "day": "06",
+  "mon": "Februar",
+  "wd": "SAMSTAG",
+  "zeit": "09:00–17:00",
+  "title": "Eislaufen im Eisstadion Liebenau",
+  "ort": "Graz-Liebenau",
+  "text": "Rauf aufs Eis! Publikumslauf mit Leihschuhen – wer nicht laufen mag, feuert an und trinkt Kakao.",
+  "konzert": "",
+  "oeffi": "Bim 4 Richtung Liebenau/Murpark",
+  "kosten": "€ 11 + Regie",
+  "icons": []
+ },
+ {
+  "kind": "frage",
+  "day": "09",
+  "mon": "Februar",
+  "wd": "DIENSTAG",
+  "zeit": "11:00–16:00",
+  "title": "Faschingsumzug der Kleinen Zeitung",
+  "ort": "Graz Innenstadt",
+  "text": "Mit unseren selbstgebastelten Kostümen mitten hinein in den größten Faschingsumzug der Steiermark!",
+  "konzert": "",
+  "oeffi": "Achtung Umleitungen/Ersatzverkehr",
+  "kosten": "nur Regie",
+  "icons": []
+ },
+ {
+  "kind": "oh",
+  "day": "11",
+  "mon": "Februar",
+  "wd": "DONNERSTAG",
+  "zeit": "17:00–20:00",
+  "title": "Aufstrich-Werkstatt",
+  "ort": "Brücke",
+  "text": "Nach dem Fasching gibt's unseren eigenen (vegetarischen) Heringsschmaus mit bunten Aufstrichen.",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "gratis · Material € 4",
+  "icons": [
+   "kochen"
+  ]
+ },
+ {
+  "kind": "fr",
+  "day": "12",
+  "mon": "Februar",
+  "wd": "FREITAG",
+  "zeit": "14:00–19:00",
+  "title": "Bowling-Nachmittag",
+  "ort": "Graz",
+  "text": "Strike! Wir gehen bowlen. Wer mag, bleibt am Abend für das Fede-Konzert in der Brücke.",
+  "konzert": "Fede Konzert",
+  "oeffi": "",
+  "kosten": "€ 12 + Regie",
+  "icons": []
+ },
+ {
+  "kind": "sa",
+  "day": "13",
+  "mon": "Februar",
+  "wd": "SAMSTAG",
+  "zeit": "09:00–17:00",
+  "title": "Schloßberg-Abenteuer: Rutsche & Märchenbahn",
+  "ort": "Graz Schloßberg",
+  "text": "Mit dem Lift auf den Schloßberg, mit der Schloßbergrutsche wieder runter und dazwischen mit der Märchengrottenbahn durch den Berg.",
+  "konzert": "",
+  "oeffi": "Bim 4/5 bis Schloßbergplatz",
+  "kosten": "€ 18 + Regie",
+  "icons": [
+   "gehen"
+  ]
+ },
+ {
+  "kind": "oh",
+  "day": "18",
+  "mon": "Februar",
+  "wd": "DONNERSTAG",
+  "zeit": "17:00–20:00",
+  "title": "Werwolf-Spieleabend",
+  "ort": "Brücke",
+  "text": "Spielen, plaudern, Snacks – komm einfach vorbei!",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "gratis",
+  "icons": []
+ },
+ {
+  "kind": "fr",
+  "day": "19",
+  "mon": "Februar",
+  "wd": "FREITAG",
+  "zeit": "14:00–18:00",
+  "title": "Kochstudio: Palatschinken-Party",
+  "ort": "Brücke",
+  "text": "Süß oder pikant? Wir machen Palatschinken mit allen Füllungen, die das Herz begehrt.",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "€ 4 + Regie",
+  "icons": [
+   "kochen"
+  ]
+ },
+ {
+  "kind": "sa",
+  "day": "20",
+  "mon": "Februar",
+  "wd": "SAMSTAG",
+  "zeit": "09:00–17:00",
+  "title": "Therme Nova",
+  "ort": "Köflach",
+  "text": "Wir besuchen unsere Lieblingstherme in Köflach. Bitte nehmt eure Badeschlapfen mit, es ist rutschig",
+  "konzert": "",
+  "oeffi": "GKB S7 bis Köflach",
+  "kosten": "€ 28 + Regie",
+  "icons": [
+   "baden"
+  ]
+ },
+ {
+  "kind": "oh",
+  "day": "25",
+  "mon": "Februar",
+  "wd": "DONNERSTAG",
+  "zeit": "17:00–20:00",
+  "title": "Brücke-Millionenshow",
+  "ort": "Brücke",
+  "text": "Heute mit Quiz – wer wird Brücke-Millionär:in?",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "gratis",
+  "icons": []
+ },
+ {
+  "kind": "blau",
+  "day": "26",
+  "mon": "Februar",
+  "wd": "FREITAG",
+  "zeit": "14:00–18:00",
+  "title": "Besuch bei der Berufsfeuerwehr Graz",
+  "ort": "Graz, Feuerwache Lendplatz",
+  "text": "Tatü-tata! Wir schauen uns Feuerwehrautos, Drehleiter und Ausrüstung aus der Nähe an und erfahren, wie ein Einsatz abläuft.",
+  "konzert": "",
+  "oeffi": "Bim 1/7 Lendplatz",
+  "kosten": "nur Regie",
+  "icons": []
+ },
+ {
+  "kind": "sa",
+  "day": "27",
+  "mon": "Februar",
+  "wd": "SAMSTAG",
+  "zeit": "09:00–17:00",
+  "title": "Schöckl-Winterzauber",
+  "ort": "Schöckl",
+  "text": "Mit der Seilbahn auf den Grazer Hausberg, Aussicht genießen und Einkehr in der Hütte.",
+  "konzert": "",
+  "oeffi": "Bus 250 bis Schöckl Talstation",
+  "kosten": "€ 25 + Regie",
+  "icons": [
+   "gehen"
+  ]
+ },
+ {
+  "kind": "oh",
+  "day": "04",
+  "mon": "März",
+  "wd": "DONNERSTAG",
+  "zeit": "17:00–20:00",
+  "title": "Frühlingsrollen",
+  "ort": "Brücke",
+  "text": "Wir rollen gemeinsam knusprige Frühlingsrollen.",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "gratis · Material € 4",
+  "icons": [
+   "kochen"
+  ]
+ },
+ {
+  "kind": "fr",
+  "day": "05",
+  "mon": "März",
+  "wd": "FREITAG",
+  "zeit": "14:00–18:00",
+  "title": "Garten-Startschuss: Samen säen",
+  "ort": "Brücke",
+  "text": "Tomaten, Kräuter, Blumen: Wir säen auf der Fensterbank vor, was später in den Schrebergarten kommt.",
+  "konzert": "3 Bengel und Charly",
+  "oeffi": "",
+  "kosten": "€ 5 + Regie",
+  "icons": []
+ },
+ {
+  "kind": "sa",
+  "day": "06",
+  "mon": "März",
+  "wd": "SAMSTAG",
+  "zeit": "09:00–17:00",
+  "title": "Kunsthaus & Murinsel-Tour",
+  "ort": "Graz",
+  "text": "Ins „Friendly Alien“, über die Murinsel und mit Picknick zum Abschluss.",
+  "konzert": "",
+  "oeffi": "Bim 1/3/6/7 bis Südtirolerplatz/Kunsthaus",
+  "kosten": "€ 10 + Regie",
+  "icons": [
+   "gehen"
+  ]
+ },
+ {
+  "kind": "oh",
+  "day": "11",
+  "mon": "März",
+  "wd": "DONNERSTAG",
+  "zeit": "17:00–20:00",
+  "title": "Pizza selber machen",
+  "ort": "Brücke",
+  "text": "Teig kneten, belegen, backen – jede:r macht die eigene Pizza.",
+  "konzert": "Andrew Collett",
+  "oeffi": "",
+  "kosten": "gratis · Material € 5",
+  "icons": [
+   "kochen"
+  ]
+ },
+ {
+  "kind": "blau",
+  "day": "12",
+  "mon": "März",
+  "wd": "FREITAG",
+  "zeit": "14:00–18:00",
+  "title": "Besuch beim Roten Kreuz Graz-Stadt",
+  "ort": "Graz",
+  "text": "Wie sieht ein Rettungsauto von innen aus? Wir lernen die Sanitäter:innen kennen und üben Erste Hilfe.",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "nur Regie",
+  "icons": []
+ },
+ {
+  "kind": "sa",
+  "day": "13",
+  "mon": "März",
+  "wd": "SAMSTAG",
+  "zeit": "09:00–17:00",
+  "title": "Puch-Museum: Roller, Mopeds & Puch-Geschichte",
+  "ort": "Graz",
+  "text": "Brumm brumm! Wir entdecken Grazer Fahrzeuggeschichte vom Puch-Roller bis zum Haflinger.",
+  "konzert": "",
+  "oeffi": "Bus/Bim Graz Linien",
+  "kosten": "€ 8 + Regie",
+  "icons": []
+ },
+ {
+  "kind": "oh",
+  "day": "18",
+  "mon": "März",
+  "wd": "DONNERSTAG",
+  "zeit": "17:00–20:00",
+  "title": "Ostereier färben",
+  "ort": "Brücke",
+  "text": "Wir färben Ostereier mit Zwiebelschalen & Naturfarben.",
+  "konzert": "Die Neffen von Tante Eleonor",
+  "oeffi": "",
+  "kosten": "gratis · Material € 4",
+  "icons": []
+ },
+ {
+  "kind": "fr",
+  "day": "19",
+  "mon": "März",
+  "wd": "FREITAG",
+  "zeit": "14:00–18:00",
+  "title": "Osterpinzen backen",
+  "ort": "Brücke",
+  "text": "Wir backen Osterpinzen – zum Selberessen und Verschenken.",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "€ 5 + Regie",
+  "icons": [
+   "kochen"
+  ]
+ },
+ {
+  "kind": "oh",
+  "day": "01",
+  "mon": "April",
+  "wd": "DONNERSTAG",
+  "zeit": "17:00–20:00",
+  "title": "Bärlauch-Pesto",
+  "ort": "Brücke",
+  "text": "Wir machen frisches Bärlauch-Pesto zum Mitnehmen.",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "gratis · Material € 5",
+  "icons": [
+   "kochen"
+  ]
+ },
+ {
+  "kind": "fr",
+  "day": "02",
+  "mon": "April",
+  "wd": "FREITAG",
+  "zeit": "14:00–18:00",
+  "title": "Schreber-Garteln: Saisonstart",
+  "ort": "Brücke-Schrebergarten",
+  "text": "Ab jetzt garteln wir jeden freien Freitag! Zum Start bereiten wir die Beete vor und setzen die Pflanzen ein, die wir im März vorgezogen haben.",
+  "konzert": "Zwa Höldn",
+  "oeffi": "",
+  "kosten": "nur Regie",
+  "icons": []
+ },
+ {
+  "kind": "sa",
+  "day": "03",
+  "mon": "April",
+  "wd": "SAMSTAG",
+  "zeit": "09:00–17:00",
+  "title": "Freilichtmuseum Stübing",
+  "ort": "Stübing",
+  "text": "Zeitreise durch alte Bauernhäuser aus ganz Österreich – mit Picknick im Grünen.",
+  "konzert": "",
+  "oeffi": "S1 bis Stübing",
+  "kosten": "€ 12 + Regie",
+  "icons": [
+   "gehen"
+  ]
+ },
+ {
+  "kind": "oh",
+  "day": "08",
+  "mon": "April",
+  "wd": "DONNERSTAG",
+  "zeit": "17:00–20:00",
+  "title": "Smoothie-Bar",
+  "ort": "Brücke",
+  "text": "Wir mixen bunte Frühlings-Smoothies.",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "gratis · Material € 4",
+  "icons": [
+   "kochen"
+  ]
+ },
+ {
+  "kind": "fr",
+  "day": "09",
+  "mon": "April",
+  "wd": "FREITAG",
+  "zeit": "14:00–19:00",
+  "title": "Diagonale: Kino beim Filmfestival",
+  "ort": "Graz",
+  "text": "Das Festival des österreichischen Films ist in der Stadt – wir schauen uns gemeinsam ein Kurzfilmprogramm an.",
+  "konzert": "Raphael Wressnig",
+  "oeffi": "",
+  "kosten": "€ 8 + Regie",
+  "icons": []
+ },
+ {
+  "kind": "sa",
+  "day": "10",
+  "mon": "April",
+  "wd": "SAMSTAG",
+  "zeit": "09:00–17:00",
+  "title": "Tierwelt Herberstein",
+  "ort": "Herberstein",
+  "text": "Geparden, Zebras, Kängurus – Safari-Feeling in der Oststeiermark.",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "€ 22 + Regie",
+  "icons": []
+ },
+ {
+  "kind": "oh",
+  "day": "15",
+  "mon": "April",
+  "wd": "DONNERSTAG",
+  "zeit": "17:00–20:00",
+  "title": "Grill-Saisonstart",
+  "ort": "Brücke (Garten)",
+  "text": "Der Griller wird angeheizt – die Gartensaison beginnt!",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "gratis · Material € 6",
+  "icons": [
+   "kochen"
+  ]
+ },
+ {
+  "kind": "fr",
+  "day": "16",
+  "mon": "April",
+  "wd": "FREITAG",
+  "zeit": "14:00–19:00",
+  "title": "Schreber-Garteln",
+  "ort": "Brücke-Schrebergarten",
+  "text": "Jäten, gießen, Beete pflegen – und schauen, was schon wächst.",
+  "konzert": "Dominik Planger",
+  "oeffi": "",
+  "kosten": "nur Regie",
+  "icons": []
+ },
+ {
+  "kind": "sa",
+  "day": "17",
+  "mon": "April",
+  "wd": "SAMSTAG",
+  "zeit": "09:00–17:00",
+  "title": "Lurgrotte Peggau – Tropfsteinhöhle",
+  "ort": "Peggau",
+  "text": "Abenteuer unter der Erde: Tropfsteine, Höhlenbär und Geheimgänge!",
+  "konzert": "",
+  "oeffi": "S1 bis Peggau-Deutschfeistritz",
+  "kosten": "€ 14 + Regie",
+  "icons": [
+   "gehen",
+   "stufen"
+  ]
+ },
+ {
+  "kind": "oh",
+  "day": "22",
+  "mon": "April",
+  "wd": "DONNERSTAG",
+  "zeit": "17:00–20:00",
+  "title": "Kräuter fürs Schrebergartl (Tag der Erde)",
+  "ort": "Brücke-Schrebergarten",
+  "text": "Zum Tag der Erde gehen wir gemeinsam ins Schrebergartl und pflanzen dort unsere Kräuter ein. Treffpunkt 17:00 in der Brücke, wir gehen gemeinsam hin.",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "gratis · Material € 5",
+  "icons": []
+ },
+ {
+  "kind": "blau",
+  "day": "23",
+  "mon": "April",
+  "wd": "FREITAG",
+  "zeit": "14:00–18:00",
+  "title": "Besuch bei der Polizei",
+  "ort": "Graz",
+  "text": "Wir besuchen eine Polizeiinspektion, sitzen im Streifenwagen und erfahren, was die Polizei den ganzen Tag macht.",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "nur Regie",
+  "icons": []
+ },
+ {
+  "kind": "sa",
+  "day": "24",
+  "mon": "April",
+  "wd": "SAMSTAG",
+  "zeit": "09:00–17:00",
+  "title": "Riegersburg: Burg & Greifvogelwarte",
+  "ort": "Riegersburg",
+  "text": "Hoch hinauf zur Burg und Adler, Falken und Eulen bei der Flugschau erleben.",
+  "konzert": "",
+  "oeffi": "S3 bis Feldbach + Bus",
+  "kosten": "€ 20 + Regie",
+  "icons": [
+   "gehen"
+  ]
+ },
+ {
+  "kind": "oh",
+  "day": "29",
+  "mon": "April",
+  "wd": "DONNERSTAG",
+  "zeit": "17:00–20:00",
+  "title": "Maibaum-Deko",
+  "ort": "Brücke",
+  "text": "Wir basteln bunte Bänder und Deko für den Mai.",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "gratis · Material € 4",
+  "icons": []
+ },
+ {
+  "kind": "fr",
+  "day": "30",
+  "mon": "April",
+  "wd": "FREITAG",
+  "zeit": "14:00–18:00",
+  "title": "Lendwirbel – Straßenfest im Lend",
+  "ort": "Graz-Lend",
+  "text": "Musik, Straßenkunst und Flohmarkt im Lendviertel – wir sind mittendrin!",
+  "konzert": "",
+  "oeffi": "Bim 1/7 Lendplatz",
+  "kosten": "nur Regie",
+  "icons": []
+ },
+ {
+  "kind": "extra",
+  "day": "05",
+  "mon": "Mai",
+  "wd": "MITTWOCH",
+  "zeit": "17:00–20:00",
+  "title": "Protesttag Gleichstellung & Poetry Slam „Frausein“",
+  "ort": "Brücke",
+  "text": "Am 5. Mai ist Europäischer Protesttag für die Gleichstellung von Menschen mit Behinderungen – passend dazu gibt's in der Brücke Poetry Slam & Ausstellung.",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "nur Regie",
+  "icons": []
+ },
+ {
+  "kind": "zu",
+  "day": "07",
+  "mon": "Mai",
+  "wd": "FREITAG",
+  "title": "Brücke geschlossen",
+  "text": "Fenstertag – kein Programm"
+ },
+ {
+  "kind": "oh",
+  "day": "13",
+  "mon": "Mai",
+  "wd": "DONNERSTAG",
+  "zeit": "17:00–20:00",
+  "title": "Wraps-Party",
+  "ort": "Brücke",
+  "text": "Jede:r füllt den eigenen Wrap.",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "gratis · Material € 5",
+  "icons": [
+   "kochen"
+  ]
+ },
+ {
+  "kind": "zu",
+  "day": "14",
+  "mon": "Mai",
+  "wd": "FREITAG",
+  "title": "Brücke geschlossen",
+  "text": "Kein Programm"
+ },
+ {
+  "kind": "oh",
+  "day": "20",
+  "mon": "Mai",
+  "wd": "DONNERSTAG",
+  "zeit": "17:00–20:00",
+  "title": "Nudel-Kochduell",
+  "ort": "Brücke",
+  "text": "Zwei Teams, eine Jury – wer kocht das beste Nudelgericht?",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "gratis · Material € 6",
+  "icons": [
+   "kochen"
+  ]
+ },
+ {
+  "kind": "blau",
+  "day": "21",
+  "mon": "Mai",
+  "wd": "FREITAG",
+  "zeit": "14:00–18:00",
+  "title": "Besuch beim Bundesheer",
+  "ort": "Graz",
+  "text": "Kaserne erleben: Fahrzeuge, Hubschrauber oder Katastrophenhilfe-Gerät aus der Nähe ansehen.",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "nur Regie",
+  "icons": []
+ },
+ {
+  "kind": "sa",
+  "day": "22",
+  "mon": "Mai",
+  "wd": "SAMSTAG",
+  "zeit": "09:00–17:00",
+  "title": "Vergnügungspark Graz",
+  "ort": "Graz Messe",
+  "text": "Autodrom, Riesenrad und Zuckerwatte – ein Tag im Vergnügungspark!",
+  "konzert": "",
+  "oeffi": "Bim 4/5 Messe",
+  "kosten": "€ 20 + Regie",
+  "icons": []
+ },
+ {
+  "kind": "zu",
+  "day": "28",
+  "mon": "Mai",
+  "wd": "FREITAG",
+  "title": "Brücke geschlossen",
+  "text": "Fenstertag – kein Programm"
+ },
+ {
+  "kind": "camp",
+  "day": "28",
+  "mon": "Mai",
+  "wd": "FR – SO",
+  "zeit": "13:00–17:00",
+  "title": "Hüttencamp Aflenz",
+  "ort": "Aflenzer Bürgeralm",
+  "text": "Abenteuer und Entspannung auf unserer Lieblings-Alm.",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "siehe Camps",
+  "icons": []
+ },
+ {
+  "kind": "oh",
+  "day": "03",
+  "mon": "Juni",
+  "wd": "DONNERSTAG",
+  "zeit": "17:00–20:00",
+  "title": "Erdbeer-Marmelade",
+  "ort": "Brücke",
+  "text": "Wir kochen Erdbeer-Marmelade ein – für uns und zum Verkauf.",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "gratis · Material € 6",
+  "icons": [
+   "kochen"
+  ]
+ },
+ {
+  "kind": "fr",
+  "day": "04",
+  "mon": "Juni",
+  "wd": "FREITAG",
+  "zeit": "14:00–19:00",
+  "title": "Schreber-Garteln",
+  "ort": "Brücke-Schrebergarten",
+  "text": "Gießen, jäten, ernten – im Schrebergarten wächst schon einiges!",
+  "konzert": "Albumpräsentation Peter Kern",
+  "oeffi": "",
+  "kosten": "nur Regie",
+  "icons": []
+ },
+ {
+  "kind": "sa",
+  "day": "05",
+  "mon": "Juni",
+  "wd": "SAMSTAG",
+  "zeit": "09:00–17:00",
+  "title": "Stubenbergsee: Minigolf & Seerunde",
+  "ort": "Stubenberg",
+  "text": "Sommer-Auftakt am See: Minigolf, Spaziergang und Eis.",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "€ 10 + Regie",
+  "icons": [
+   "gehen"
+  ]
+ },
+ {
+  "kind": "oh",
+  "day": "10",
+  "mon": "Juni",
+  "wd": "DONNERSTAG",
+  "zeit": "17:00–20:00",
+  "title": "Grillabend",
+  "ort": "Brücke (Garten)",
+  "text": "Grillabend im Garten.",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "gratis · Material € 6",
+  "icons": [
+   "kochen"
+  ]
+ },
+ {
+  "kind": "fr",
+  "day": "11",
+  "mon": "Juni",
+  "wd": "FREITAG",
+  "zeit": "14:00–18:00",
+  "title": "Schreber-Garteln mit Picknick",
+  "ort": "Brücke-Schrebergarten",
+  "text": "Erst garteln, dann picknicken: Wir packen den Picknickkorb und genießen den Sommer im Schrebergartl.",
+  "konzert": "Murwärts Open Air (Silverfuchs)",
+  "oeffi": "",
+  "kosten": "€ 5 + Regie",
+  "icons": []
+ },
+ {
+  "kind": "sa",
+  "day": "12",
+  "mon": "Juni",
+  "wd": "SAMSTAG",
+  "zeit": "09:00–17:00",
+  "title": "Freibad-Saisonstart",
+  "ort": "Graz",
+  "text": "Ab ins Wasser! Wir eröffnen die Badesaison im Freibad (Augartenbad oder Bad Straßgang).",
+  "konzert": "",
+  "oeffi": "Bim/Bus Graz Linien",
+  "kosten": "€ 6 + Regie",
+  "icons": [
+   "baden"
+  ]
+ },
+ {
+  "kind": "oh",
+  "day": "17",
+  "mon": "Juni",
+  "wd": "DONNERSTAG",
+  "zeit": "17:00–20:00",
+  "title": "Eis selber machen",
+  "ort": "Brücke",
+  "text": "Wir machen unser eigenes Frucht-Eis.",
+  "konzert": "Murwärts: Aniada a Noar & Martin Moro",
+  "oeffi": "",
+  "kosten": "gratis · Material € 5",
+  "icons": [
+   "kochen"
+  ]
+ },
+ {
+  "kind": "fr",
+  "day": "18",
+  "mon": "Juni",
+  "wd": "FREITAG",
+  "zeit": "14:00–18:00",
+  "title": "Schreber-Garteln & Kräuterlimonade",
+  "ort": "Brücke-Schrebergarten",
+  "text": "Wir ernten Minze & Melisse und machen daraus Limonade.",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "€ 2 + Regie",
+  "icons": [
+   "kochen"
+  ]
+ },
+ {
+  "kind": "sa",
+  "day": "19",
+  "mon": "Juni",
+  "wd": "SAMSTAG",
+  "zeit": "09:00–17:00",
+  "title": "Schwarzlsee: Baden & Beachvolleyball",
+  "ort": "Unterpremstätten",
+  "text": "Sonne, See und Beachvolleyball am Schwarzlsee.",
+  "konzert": "",
+  "oeffi": "Regionalbus",
+  "kosten": "€ 6 + Regie",
+  "icons": [
+   "baden"
+  ]
+ },
+ {
+  "kind": "oh",
+  "day": "24",
+  "mon": "Juni",
+  "wd": "DONNERSTAG",
+  "zeit": "17:00–20:00",
+  "title": "Sommer-Abschlussfest",
+  "ort": "Brücke (Garten)",
+  "text": "Wir feiern den Sommer und den längsten Tag des Jahres: Grillen, Spiele, Fotos vom Halbjahr und Sonnwend-Stimmung an der Feuerschale.",
+  "konzert": "",
+  "oeffi": "",
+  "kosten": "gratis · Material € 8",
+  "icons": [
+   "kochen"
+  ]
+ },
+ {
+  "kind": "fr",
+  "day": "25",
+  "mon": "Juni",
+  "wd": "FREITAG",
+  "zeit": "14:00–18:00",
+  "title": "Murwärts-Deko: Wir schmücken den Garten",
+  "ort": "Brücke (Garten)",
+  "text": "Lichterketten, Fähnchen, Blumen: Wir machen den Brücke-Garten schön fürs Open-Air-Konzert am Abend.",
+  "konzert": "Murwärts: Boxty",
+  "oeffi": "",
+  "kosten": "€ 3 + Regie",
+  "icons": []
+ },
+ {
+  "kind": "sa",
+  "day": "26",
+  "mon": "Juni",
+  "wd": "SAMSTAG",
+  "zeit": "09:00–17:00",
+  "title": "Schloss Eggenberg & Pfauen-Picknick",
+  "ort": "Graz-Eggenberg",
+  "text": "Schlosspark mit Pfauen, Planetengarten und großem Picknick zum Abschluss.",
+  "konzert": "",
+  "oeffi": "Bim 1 bis Schloss Eggenberg",
+  "kosten": "€ 5 + Regie",
+  "icons": [
+   "gehen"
+  ]
+ }
+]

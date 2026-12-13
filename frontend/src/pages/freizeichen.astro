@@ -1,17 +1,24 @@
 ---
 import MainLayout from '../layouts/layout.astro';
 import Einfach from '../components/Einfach.astro';
+import { terminListe } from '../lib/freizeichen';
 
 // Neues Heft = Dateien in public/freizeichen/ und src/data/freizeichen/ tauschen, Werte hier anpassen.
 // Audio + Sprechtexte erzeugt fz/audio_build.py aus programm.json, das Kalender-Abo fz/ics_build.py.
 const ausgabe = 'FreiZeichen #1 · Februar bis Juni 2027';
 const pdf = '/freizeichen/FreiZeichen-1-2027_Februar-Juni.pdf';
 const ics = '/freizeichen/freizeichen-2027-1.ics';
+const webcal = `webcal://diebruecke.social${ics}`; // Abo statt einmaliger Download, damit Änderungen ankommen
 const telefon = '0316 67 22 48';
 const mail = 'office@diebruecke.cc';
 const mailto = `mailto:${mail}?subject=${encodeURIComponent('Anmeldung FreiZeichen')}`;
 
 const texte = import.meta.glob('../data/freizeichen/*.txt', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+const termine = terminListe();
+const monate = [...new Set(termine.map((t) => t.monat))].map((m) => ({ monat: m, liste: termine.filter((t) => t.monat === m) }));
+const feld = 'w-full bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl px-5 py-3 outline-none focus:ring-2 focus:ring-rose-500 focus:border-transparent dark:text-white';
+const lab = 'block text-xs font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-2 ml-1';
+
 const kapitel = [
     ['00-hallo', 'Hallo und Anmeldung'],
     ['01-februar', 'Februar'],
@@ -26,9 +33,10 @@ const kapitel = [
     <Einfach title="FreiZeichen: unser Freizeit-Programm">
         <p>Im FreiZeichen stehen alle Termine der Freizeit-Assistenz.<br/>Von Februar bis Juni 2027.</p>
         <p>Du kannst das Programm hier <strong>anhören</strong>.<br/>Drück auf den Knopf mit dem Dreieck.</p>
-        <ul>
+        <p><button type="button" data-fz-alle class="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-rose-500 dark:bg-rose-600 text-white font-bold"><i class="fa-solid fa-play" aria-hidden="true"></i> Alles anhören</button></p>
+        <ul data-fz-playlist>
             {kapitel.map((k) => (
-                <li><span class="block font-bold">{k.titel}</span><audio controls preload="none" src={k.mp3} class="w-full mt-2 mb-4"></audio></li>
+                <li><span class="block font-bold">{k.titel}</span><audio controls preload="none" src={k.mp3} data-titel={k.titel} class="w-full mt-2 mb-4"></audio></li>
             ))}
         </ul>
         <p>Du willst mitmachen?<br/>Schreib uns am besten eine E-Mail: <a href={mailto}>{mail}</a></p>
@@ -57,7 +65,7 @@ const kapitel = [
                             <i class="fa-solid fa-headphones" aria-hidden="true"></i> Anhören
                         </a>
                     </div>
-                    <p class="mt-6 text-sm text-slate-500 dark:text-slate-400">PDF mit Texten für Screenreader. Anmeldung am besten schriftlich an <a href={mailto} class="underline font-bold">{mail}</a> oder telefonisch unter <a href="tel:+43316672248" class="underline font-bold">{telefon}</a>. Gedruckt gibt es das Heft bei uns in der Grabenstraße 39a.</p>
+                    <p class="mt-6 text-sm text-slate-500 dark:text-slate-400">PDF mit Texten für Screenreader. Anmeldung am besten schriftlich, <a href="#anmelden" class="underline font-bold">gleich hier im Formular</a>, an <a href={mailto} class="underline font-bold">{mail}</a> oder telefonisch unter <a href="tel:+43316672248" class="underline font-bold">{telefon}</a>. Gedruckt gibt es das Heft bei uns in der Grabenstraße 39a.</p>
                 </div>
                 <a href={pdf} target="_blank" rel="noopener" class="block justify-self-center">
                     <img src="/freizeichen/titel.webp" width="900" height="1273" alt="Titelseite des FreiZeichen-Hefts Februar bis Juni 2027 mit Gruppenfoto" class="w-full max-w-sm rounded-xl shadow-[0_30px_60px_rgba(0,0,0,0.18)] -rotate-2 hover:rotate-0 transition-transform duration-500" />
@@ -68,12 +76,13 @@ const kapitel = [
         <section id="anhoeren" class="px-6 sm:px-10 py-20 bg-slate-50 dark:bg-slate-950 transition-colors duration-500 scroll-mt-24">
             <div class="max-w-5xl mx-auto">
                 <h2 class="text-3xl md:text-4xl font-display font-black text-slate-900 dark:text-white mb-4">Zum Anhören</h2>
-                <p class="text-slate-600 dark:text-slate-400 mb-10 max-w-2xl">Alle Termine vorgelesen, Monat für Monat. Den Text zum Mitlesen gibt es unter jedem Kapitel.</p>
-                <ol class="grid md:grid-cols-2 gap-4">
+                <p class="text-slate-600 dark:text-slate-400 mb-6 max-w-2xl">Alle Termine vorgelesen, Monat für Monat. Die Kapitel laufen nacheinander durch. Den Text zum Mitlesen gibt es unter jedem Kapitel.</p>
+                <button type="button" data-fz-alle class="mb-10 inline-flex items-center gap-3 px-6 py-3 rounded-full bg-rose-500 dark:bg-rose-600 hover:bg-rose-600 dark:hover:bg-rose-700 text-white font-bold transition-colors"><i class="fa-solid fa-play" aria-hidden="true"></i> Alles anhören</button>
+                <ol class="grid md:grid-cols-2 gap-4" data-fz-playlist>
                     {kapitel.map((k) => (
                         <li class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800">
                             <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-3">{k.titel}</h3>
-                            <audio controls preload="none" src={k.mp3} class="w-full" aria-label={`FreiZeichen anhören: ${k.titel}`}></audio>
+                            <audio controls preload="none" src={k.mp3} data-titel={k.titel} class="w-full" aria-label={`FreiZeichen anhören: ${k.titel}`}></audio>
                             {k.text && (
                                 <details class="mt-3 text-sm text-slate-600 dark:text-slate-400">
                                     <summary class="cursor-pointer font-bold text-slate-700 dark:text-slate-300">Text zum Mitlesen</summary>
@@ -86,15 +95,62 @@ const kapitel = [
             </div>
         </section>
 
-        <section class="px-6 sm:px-10 py-20 bg-white dark:bg-slate-900 rounded-b-[48px] md:rounded-b-[64px] transition-colors duration-500">
+        <section id="anmelden" class="px-6 sm:px-10 py-20 bg-white dark:bg-slate-900 transition-colors duration-500 scroll-mt-24">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-display font-black text-slate-900 dark:text-white mb-4">Gleich anmelden</h2>
+                <p class="text-slate-600 dark:text-slate-400 mb-10">Kreuz deine Termine an und schick uns die Anmeldung. Wir bestätigen dir schriftlich. Du kannst auch eine E-Mail an <a href={mailto} class="underline font-bold">{mail}</a> schreiben oder anrufen: <a href="tel:+43316672248" class="underline font-bold">{telefon}</a>.</p>
+                {termine.length === 0 ? (
+                    <p class="font-bold text-slate-900 dark:text-white">Für dieses Heft sind keine Termine mehr offen. Das nächste FreiZeichen kommt bald.</p>
+                ) : (
+                <form id="fz-form" class="space-y-6" novalidate>
+                    <fieldset>
+                        <legend class={lab}>Deine Termine</legend>
+                        <div class="space-y-3">
+                            {monate.map((m, i) => (
+                                <details class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800" open={i === 0}>
+                                    <summary class="cursor-pointer px-5 py-3 font-bold text-slate-900 dark:text-white">{m.monat} <span class="fz-count text-rose-600 dark:text-rose-400 text-sm"></span></summary>
+                                    <div class="px-5 pb-4 grid gap-2">
+                                        {m.liste.map((t) => (
+                                            <label class="flex items-start gap-3 text-slate-700 dark:text-slate-300 cursor-pointer">
+                                                <input type="checkbox" name="termine" value={t.id} class="mt-1 w-5 h-5 accent-rose-600 shrink-0" />
+                                                <span>{t.label}</span>
+                                            </label>
+                                        ))}
+                                    </div>
+                                </details>
+                            ))}
+                        </div>
+                    </fieldset>
+                    <div class="grid sm:grid-cols-2 gap-5">
+                        <div><label for="fz-name" class={lab}>Name *</label><input id="fz-name" name="name" required maxlength="200" autocomplete="name" class={feld} /></div>
+                        <div><label for="fz-email" class={lab}>E-Mail *</label><input id="fz-email" name="email" type="email" required maxlength="200" autocomplete="email" class={feld} placeholder="deine oder von deiner Begleitung" /></div>
+                        <div><label for="fz-tel" class={lab}>Telefon</label><input id="fz-tel" name="telefon" type="tel" maxlength="50" autocomplete="tel" class={feld} /></div>
+                        <div><label for="fz-begl" class={lab}>Begleitung / Betreuung</label><input id="fz-begl" name="begleitung" maxlength="300" class={feld} placeholder="Name und Kontakt, falls jemand mitorganisiert" /></div>
+                    </div>
+                    <div><label for="fz-msg" class={lab}>Nachricht</label><textarea id="fz-msg" name="nachricht" rows="3" maxlength="2000" class={feld} placeholder="z. B. Fragen oder Treffpunkt"></textarea>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-2 ml-1">Bitte keine Gesundheitsdaten ins Formular schreiben. Das besprechen wir gerne persönlich.</p></div>
+                    <div class="hidden" aria-hidden="true"><label for="fz-hp">Bitte leer lassen</label><input id="fz-hp" name="website_check" tabindex="-1" autocomplete="off" /></div>
+                    <label class="flex items-start gap-3 text-sm text-slate-600 dark:text-slate-400 cursor-pointer">
+                        <input type="checkbox" name="einverstanden" required class="mt-0.5 w-5 h-5 accent-rose-600 shrink-0" />
+                        <span>Ich bin einverstanden, dass die Brücke meine Angaben für die Anmeldung verwendet. Mehr dazu im <a href="/datenschutz" class="underline">Datenschutz</a>.</span>
+                    </label>
+                    <div id="fz-msgbox" class="hidden" role="status" aria-live="polite"></div>
+                    <button type="submit" id="fz-btn" class="w-full bg-rose-500 dark:bg-rose-600 hover:bg-rose-600 dark:hover:bg-rose-700 text-white font-bold text-lg rounded-2xl py-4 transition-colors disabled:opacity-50">Anmeldung absenden</button>
+                </form>
+                )}
+            </div>
+        </section>
+
+        <section class="px-6 sm:px-10 py-20 bg-slate-50 dark:bg-slate-950 rounded-b-[48px] md:rounded-b-[64px] transition-colors duration-500">
             <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-10 items-center">
                 <div class="bg-rose-600 text-white rounded-3xl p-8">
                     <i class="fa-solid fa-calendar-plus text-3xl mb-5" aria-hidden="true"></i>
                     <h2 class="text-2xl md:text-3xl font-display font-black mb-3">Alle Termine im Handy</h2>
                     <p class="leading-relaxed mb-6">Für Betreuer:innen und Angehörige: Das Kalender-Abo holt alle FreiZeichen-Termine in deinen Kalender. Ändert sich ein Termin, ändert er sich auch bei dir.</p>
-                    <a href={ics} class="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-white text-rose-700 font-bold">
-                        <i class="fa-solid fa-download" aria-hidden="true"></i> Kalender abonnieren
+                    <a href={webcal} class="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-white text-rose-700 font-bold whitespace-nowrap">
+                        <i class="fa-solid fa-calendar-plus" aria-hidden="true"></i> Kalender abonnieren
                     </a>
+                    <p class="mt-4 text-xs text-white/80">Funktioniert mit Apple, Outlook und Google Kalender (dort „Per URL hinzufügen“: <span class="select-all break-all">https://diebruecke.social{ics}</span>).</p>
                 </div>
                 <div>
                     <h2 class="text-2xl font-display font-black text-slate-900 dark:text-white mb-2">Mitmachen</h2>
@@ -104,3 +160,64 @@ const kapitel = [
         </section>
     </div>
 </MainLayout>
+
+<script>
+    function initFz() {
+        const form = document.getElementById('fz-form') as HTMLFormElement | null;
+        if (!form || form.dataset.ready) return;
+        form.dataset.ready = '1';
+        const box = document.getElementById('fz-msgbox')!;
+        const btn = document.getElementById('fz-btn') as HTMLButtonElement;
+        const zaehle = () => form.querySelectorAll('details').forEach((d) => {
+            const n = d.querySelectorAll('input:checked').length;
+            d.querySelector('.fz-count')!.textContent = n ? `· ${n} gewählt` : '';
+        });
+        form.addEventListener('change', zaehle);
+        const zeige = (text: string, gut: boolean) => {
+            box.textContent = text;
+            box.className = `p-4 rounded-xl text-sm font-bold ${gut ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-200' : 'bg-rose-100 text-rose-800 dark:bg-rose-900/40 dark:text-rose-200'}`;
+        };
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const fd = new FormData(form);
+            const data = { name: fd.get('name'), email: fd.get('email'), telefon: fd.get('telefon'), begleitung: fd.get('begleitung'), nachricht: fd.get('nachricht'), website_check: fd.get('website_check'), termine: fd.getAll('termine'), einverstanden: fd.get('einverstanden') === 'on' };
+            if (!data.termine.length) return zeige('Bitte kreuz mindestens einen Termin an.', false);
+            if (!form.reportValidity()) return;
+            btn.disabled = true;
+            try {
+                const r = await fetch('/api/freizeichen-anmeldung', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+                const res = await r.json();
+                zeige(res.message, r.ok);
+                if (r.ok) { form.reset(); zaehle(); }
+            } catch { zeige('Verbindungsfehler. Bitte schreib uns an office@diebruecke.cc.', false); }
+            finally { btn.disabled = false; }
+        });
+    }
+    initFz();
+    document.addEventListener('astro:after-swap', initFz);
+    // Audio: Kapitel laufen nacheinander, nur eines spielt, Steuerung am Sperrbildschirm (Media Session)
+    function initAudio() {
+        document.querySelectorAll<HTMLElement>('[data-fz-playlist]').forEach((liste) => {
+            if (liste.dataset.ready) return;
+            liste.dataset.ready = '1';
+            const tracks = [...liste.querySelectorAll('audio')];
+            const prev = liste.previousElementSibling; // Knopf steht direkt vor der Liste (bzw. in einem <p> davor)
+            const knopf = prev?.matches('[data-fz-alle]') ? prev : prev?.querySelector('[data-fz-alle]');
+            const spiele = (i: number) => { if (tracks[i]) { tracks[i].play(); tracks[i].scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } };
+            knopf?.addEventListener('click', () => spiele(Math.max(0, tracks.findIndex((t) => !t.paused))));
+            tracks.forEach((t, i) => {
+                t.addEventListener('play', () => {
+                    document.querySelectorAll('audio').forEach((a) => { if (a !== t) a.pause(); });
+                    if ('mediaSession' in navigator) {
+                        navigator.mediaSession.metadata = new MediaMetadata({ title: t.dataset.titel || 'FreiZeichen', artist: 'Die Brücke', album: 'FreiZeichen – Freizeitprogramm', artwork: [{ src: '/freizeichen/titel.webp', sizes: '900x1273', type: 'image/webp' }] });
+                        navigator.mediaSession.setActionHandler('nexttrack', i < tracks.length - 1 ? () => spiele(i + 1) : null);
+                        navigator.mediaSession.setActionHandler('previoustrack', i > 0 ? () => spiele(i - 1) : null);
+                    }
+                });
+                t.addEventListener('ended', () => spiele(i + 1));
+            });
+        });
+    }
+    initAudio();
+    document.addEventListener('astro:after-swap', initAudio);
+</script>

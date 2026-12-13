@@ -33,6 +33,13 @@ Monorepo: `frontend/` (Astro 5, SSR via `@astrojs/node` standalone, Tailwind) un
 - Seite `/freizeichen` (`frontend/src/pages/freizeichen.astro`): Heft-PDF (PDF/UA), Audio je Monat (`public/freizeichen/audio/*.mp3`, eigenes `<audio>`, kein externer Player), Text zum Mitlesen aus `src/data/freizeichen/*.txt`, Kalender-Abo `public/freizeichen/freizeichen-2027-1.ics`. Verlinkt in Footer, Command Palette, Sitemap, Einfache-Sprache-Hinweis.
 - Erzeugen: `audio_build.py` (Sprechtexte; MP3 mit `azure_tts.py`, Stimme de-AT-IngridNeural, Key `AZURE_SPEECH_KEY`/`AZURE_SPEECH_REGION` in `.env`, Gratis-Tarif F0) und `ics_build.py` aus `programm.json` (OneDrive `Folder Designs/FreiZeichen #1 2027/`). Bei Terminänderung beide neu laufen lassen und Dateien tauschen.
 - Fotofreigaben laut Checkliste im OneDrive-Ordner nachziehen (Repo öffentlich, PDF enthält Fotos).
+- Anmeldeformular auf /freizeichen → `api/freizeichen-anmeldung.ts` → Directus `inbox` (Flow „Kontaktformular → E-Mail“ an office@). Termine aus `src/data/freizeichen/programm.json` über `lib/freizeichen.ts` (nur kommende, Server prüft Termin-IDs). Neues Heft: programm.json tauschen, `JAHR`/`MON` in lib/freizeichen.ts prüfen.
+- Audio: „Alles anhören“ spielt Kapitel nacheinander, Media Session (Sperrbildschirm). Kalender-Knopf = `webcal://`.
+- Freizeitassistenz-Seite: `services.program_file` (Directus) zeigt seit 13.12.2026 auf das FreiZeichen-PDF.
+
+## Web-App-Manifest (13.12.2026)
+- `public/manifest.webmanifest`, Icons `public/icons/` (weißes Logo 2027 auf #ec003f), eingebunden in `layout.astro`.
+- Offen: `/_astro/*` kommt vom Container mit `immutable`, Plesk-nginx überschreibt mit `max-age=0` → in Plesk (Apache & nginx) prüfen.
 
 ## Einfache Sprache
 

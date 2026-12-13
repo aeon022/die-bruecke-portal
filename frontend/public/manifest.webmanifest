@@ -1,0 +1,19 @@
+{
+  "name": "Die Brücke – soziokulturelles Zentrum",
+  "short_name": "Die Brücke",
+  "description": "Kultur, Freizeitassistenz und Begegnung in Graz.",
+  "lang": "de",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ec003f",
+  "theme_color": "#ffffff",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Kalender", "url": "/events" },
+    { "name": "FreiZeichen", "url": "/freizeichen" }
+  ]
+}
