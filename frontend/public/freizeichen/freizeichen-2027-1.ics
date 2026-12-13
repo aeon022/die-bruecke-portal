@@ -1,0 +1,622 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Die Bruecke//FreiZeichen//DE
+CALSCALE:GREGORIAN
+X-WR-CALNAME:FreiZeichen – Die Brücke
+X-WR-TIMEZONE:Europe/Vienna
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fz2027-1-20270204-oh@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Faschings-Obstclowns
+DESCRIPTION:Wir zaubern lustige Clowngesichter aus Obst\, bunte Obstspieß
+ e und Joghurt-Dips – Faschingsspaß ohne Fett!\nKosten: gratis · Materi
+ al € 4\nAnmeldung am besten schriftlich: office@diebruecke.cc – oder T
+ el. 0316 67 22 48
+LOCATION:Brücke
+DTSTART;TZID=Europe/Vienna:20270204T170000
+DTEND;TZID=Europe/Vienna:20270204T200000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270205-fr@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Kostüm-Werkstatt für den Faschingsumzug
+DESCRIPTION:Wir basteln Masken\, Hüte und Kostüme für den großen Umzug
+  am Faschingsdienstag.\nKosten: € 5 + Regie\nAnmeldung am besten schrift
+ lich: office@diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Brücke
+DTSTART;TZID=Europe/Vienna:20270205T140000
+DTEND;TZID=Europe/Vienna:20270205T180000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270206-sa@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Eislaufen im Eisstadion Liebenau
+DESCRIPTION:Rauf aufs Eis! Publikumslauf mit Leihschuhen – wer nicht lau
+ fen mag\, feuert an und trinkt Kakao.\nKosten: € 11 + Regie\nAnmeldung a
+ m besten schriftlich: office@diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Graz-Liebenau
+DTSTART;TZID=Europe/Vienna:20270206T090000
+DTEND;TZID=Europe/Vienna:20270206T170000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270209-frage@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Faschingsumzug der Kleinen Zeitung
+DESCRIPTION:Mit unseren selbstgebastelten Kostümen mitten hinein in den g
+ rößten Faschingsumzug der Steiermark!\nKosten: nur Regie\nAnmeldung am b
+ esten schriftlich: office@diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Graz Innenstadt
+DTSTART;TZID=Europe/Vienna:20270209T110000
+DTEND;TZID=Europe/Vienna:20270209T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270211-oh@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Aufstrich-Werkstatt
+DESCRIPTION:Nach dem Fasching gibt's unseren eigenen (vegetarischen) Herin
+ gsschmaus mit bunten Aufstrichen.\nKosten: gratis · Material € 4\nAnmel
+ dung am besten schriftlich: office@diebruecke.cc – oder Tel. 0316 67 22 
+ 48
+LOCATION:Brücke
+DTSTART;TZID=Europe/Vienna:20270211T170000
+DTEND;TZID=Europe/Vienna:20270211T200000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270212-fr@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Bowling-Nachmittag
+DESCRIPTION:Strike! Wir gehen bowlen. Wer mag\, bleibt am Abend für das F
+ ede-Konzert in der Brücke.\nKosten: € 12 + Regie\nAnmeldung am besten s
+ chriftlich: office@diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Graz
+DTSTART;TZID=Europe/Vienna:20270212T140000
+DTEND;TZID=Europe/Vienna:20270212T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270213-sa@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Schloßberg-Abenteuer: Rutsche & Märchenbahn
+DESCRIPTION:Mit dem Lift auf den Schloßberg\, mit der Schloßbergrutsche 
+ wieder runter und dazwischen mit der Märchengrottenbahn durch den Berg.\n
+ Kosten: € 18 + Regie\nAnmeldung am besten schriftlich: office@diebruecke
+ .cc – oder Tel. 0316 67 22 48
+LOCATION:Graz Schloßberg
+DTSTART;TZID=Europe/Vienna:20270213T090000
+DTEND;TZID=Europe/Vienna:20270213T170000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270218-oh@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Werwolf-Spieleabend
+DESCRIPTION:Spielen\, plaudern\, Snacks – komm einfach vorbei!\nKosten: 
+ gratis\nAnmeldung am besten schriftlich: office@diebruecke.cc – oder Tel
+ . 0316 67 22 48
+LOCATION:Brücke
+DTSTART;TZID=Europe/Vienna:20270218T170000
+DTEND;TZID=Europe/Vienna:20270218T200000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270219-fr@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Kochstudio: Palatschinken-Party
+DESCRIPTION:Süß oder pikant? Wir machen Palatschinken mit allen Füllung
+ en\, die das Herz begehrt.\nKosten: € 4 + Regie\nAnmeldung am besten sch
+ riftlich: office@diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Brücke
+DTSTART;TZID=Europe/Vienna:20270219T140000
+DTEND;TZID=Europe/Vienna:20270219T180000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270220-sa@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Therme Nova
+DESCRIPTION:Wir besuchen unsere Lieblingstherme in Köflach. Bitte nehmt e
+ ure Badeschlapfen mit\, es ist rutschig\nKosten: € 28 + Regie\nAnmeldung
+  am besten schriftlich: office@diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Köflach
+DTSTART;TZID=Europe/Vienna:20270220T090000
+DTEND;TZID=Europe/Vienna:20270220T170000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270225-oh@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Brücke-Millionenshow
+DESCRIPTION:Heute mit Quiz – wer wird Brücke-Millionär:in?\nKosten: gr
+ atis\nAnmeldung am besten schriftlich: office@diebruecke.cc – oder Tel. 
+ 0316 67 22 48
+LOCATION:Brücke
+DTSTART;TZID=Europe/Vienna:20270225T170000
+DTEND;TZID=Europe/Vienna:20270225T200000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270226-blau@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Besuch bei der Berufsfeuerwehr Graz
+DESCRIPTION:Tatü-tata! Wir schauen uns Feuerwehrautos\, Drehleiter und Au
+ srüstung aus der Nähe an und erfahren\, wie ein Einsatz abläuft.\nAnfra
+ ge offen – Termin noch nicht fix.\nKosten: nur Regie\nAnmeldung am beste
+ n schriftlich: office@diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Graz\, Feuerwache Lendplatz
+DTSTART;TZID=Europe/Vienna:20270226T140000
+DTEND;TZID=Europe/Vienna:20270226T180000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270227-sa@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Schöckl-Winterzauber
+DESCRIPTION:Mit der Seilbahn auf den Grazer Hausberg\, Aussicht genießen 
+ und Einkehr in der Hütte.\nKosten: € 25 + Regie\nAnmeldung am besten sc
+ hriftlich: office@diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Schöckl
+DTSTART;TZID=Europe/Vienna:20270227T090000
+DTEND;TZID=Europe/Vienna:20270227T170000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270304-oh@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Frühlingsrollen
+DESCRIPTION:Wir rollen gemeinsam knusprige Frühlingsrollen.\nKosten: grat
+ is · Material € 4\nAnmeldung am besten schriftlich: office@diebruecke.c
+ c – oder Tel. 0316 67 22 48
+LOCATION:Brücke
+DTSTART;TZID=Europe/Vienna:20270304T170000
+DTEND;TZID=Europe/Vienna:20270304T200000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270305-fr@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Garten-Startschuss: Samen säen
+DESCRIPTION:Tomaten\, Kräuter\, Blumen: Wir säen auf der Fensterbank vor
+ \, was später in den Schrebergarten kommt.\nKosten: € 5 + Regie\nAnmeld
+ ung am besten schriftlich: office@diebruecke.cc – oder Tel. 0316 67 22 4
+ 8
+LOCATION:Brücke
+DTSTART;TZID=Europe/Vienna:20270305T140000
+DTEND;TZID=Europe/Vienna:20270305T180000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270306-sa@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Kunsthaus & Murinsel-Tour
+DESCRIPTION:Ins „Friendly Alien“\, über die Murinsel und mit Picknick
+  zum Abschluss.\nKosten: € 10 + Regie\nAnmeldung am besten schriftlich: 
+ office@diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Graz
+DTSTART;TZID=Europe/Vienna:20270306T090000
+DTEND;TZID=Europe/Vienna:20270306T170000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270311-oh@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Pizza selber machen
+DESCRIPTION:Teig kneten\, belegen\, backen – jede:r macht die eigene Piz
+ za.\nKosten: gratis · Material € 5\nAnmeldung am besten schriftlich: of
+ fice@diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Brücke
+DTSTART;TZID=Europe/Vienna:20270311T170000
+DTEND;TZID=Europe/Vienna:20270311T200000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270312-blau@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Besuch beim Roten Kreuz Graz-Stadt
+DESCRIPTION:Wie sieht ein Rettungsauto von innen aus? Wir lernen die Sanit
+ äter:innen kennen und üben Erste Hilfe.\nAnfrage offen – Termin noch n
+ icht fix.\nKosten: nur Regie\nAnmeldung am besten schriftlich: office@dieb
+ ruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Graz
+DTSTART;TZID=Europe/Vienna:20270312T140000
+DTEND;TZID=Europe/Vienna:20270312T180000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270313-sa@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Puch-Museum: Roller\, Mopeds & Puch-Geschichte
+DESCRIPTION:Brumm brumm! Wir entdecken Grazer Fahrzeuggeschichte vom Puch-
+ Roller bis zum Haflinger.\nKosten: € 8 + Regie\nAnmeldung am besten schr
+ iftlich: office@diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Graz
+DTSTART;TZID=Europe/Vienna:20270313T090000
+DTEND;TZID=Europe/Vienna:20270313T170000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270318-oh@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Ostereier färben
+DESCRIPTION:Wir färben Ostereier mit Zwiebelschalen & Naturfarben.\nKoste
+ n: gratis · Material € 4\nAnmeldung am besten schriftlich: office@diebr
+ uecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Brücke
+DTSTART;TZID=Europe/Vienna:20270318T170000
+DTEND;TZID=Europe/Vienna:20270318T200000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270319-fr@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Osterpinzen backen
+DESCRIPTION:Wir backen Osterpinzen – zum Selberessen und Verschenken.\nK
+ osten: € 5 + Regie\nAnmeldung am besten schriftlich: office@diebruecke.c
+ c – oder Tel. 0316 67 22 48
+LOCATION:Brücke
+DTSTART;TZID=Europe/Vienna:20270319T140000
+DTEND;TZID=Europe/Vienna:20270319T180000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270401-oh@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Bärlauch-Pesto
+DESCRIPTION:Wir machen frisches Bärlauch-Pesto zum Mitnehmen.\nKosten: gr
+ atis · Material € 5\nAnmeldung am besten schriftlich: office@diebruecke
+ .cc – oder Tel. 0316 67 22 48
+LOCATION:Brücke
+DTSTART;TZID=Europe/Vienna:20270401T170000
+DTEND;TZID=Europe/Vienna:20270401T200000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270402-fr@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Schreber-Garteln: Saisonstart
+DESCRIPTION:Ab jetzt garteln wir jeden freien Freitag! Zum Start bereiten 
+ wir die Beete vor und setzen die Pflanzen ein\, die wir im März vorgezoge
+ n haben.\nKosten: nur Regie\nAnmeldung am besten schriftlich: office@diebr
+ uecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Brücke-Schrebergarten
+DTSTART;TZID=Europe/Vienna:20270402T140000
+DTEND;TZID=Europe/Vienna:20270402T180000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270403-sa@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Freilichtmuseum Stübing
+DESCRIPTION:Zeitreise durch alte Bauernhäuser aus ganz Österreich – mi
+ t Picknick im Grünen.\nKosten: € 12 + Regie\nAnmeldung am besten schrif
+ tlich: office@diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Stübing
+DTSTART;TZID=Europe/Vienna:20270403T090000
+DTEND;TZID=Europe/Vienna:20270403T170000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270408-oh@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Smoothie-Bar
+DESCRIPTION:Wir mixen bunte Frühlings-Smoothies.\nKosten: gratis · Mater
+ ial € 4\nAnmeldung am besten schriftlich: office@diebruecke.cc – oder 
+ Tel. 0316 67 22 48
+LOCATION:Brücke
+DTSTART;TZID=Europe/Vienna:20270408T170000
+DTEND;TZID=Europe/Vienna:20270408T200000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270409-fr@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Diagonale: Kino beim Filmfestival
+DESCRIPTION:Das Festival des österreichischen Films ist in der Stadt – 
+ wir schauen uns gemeinsam ein Kurzfilmprogramm an.\nKosten: € 8 + Regie\
+ nAnmeldung am besten schriftlich: office@diebruecke.cc – oder Tel. 0316 
+ 67 22 48
+LOCATION:Graz
+DTSTART;TZID=Europe/Vienna:20270409T140000
+DTEND;TZID=Europe/Vienna:20270409T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270410-sa@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Tierwelt Herberstein
+DESCRIPTION:Geparden\, Zebras\, Kängurus – Safari-Feeling in der Ostste
+ iermark.\nKosten: € 22 + Regie\nAnmeldung am besten schriftlich: office@
+ diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Herberstein
+DTSTART;TZID=Europe/Vienna:20270410T090000
+DTEND;TZID=Europe/Vienna:20270410T170000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270415-oh@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Grill-Saisonstart
+DESCRIPTION:Der Griller wird angeheizt – die Gartensaison beginnt!\nKost
+ en: gratis · Material € 6\nAnmeldung am besten schriftlich: office@dieb
+ ruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Brücke (Garten)
+DTSTART;TZID=Europe/Vienna:20270415T170000
+DTEND;TZID=Europe/Vienna:20270415T200000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270416-fr@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Schreber-Garteln
+DESCRIPTION:Jäten\, gießen\, Beete pflegen – und schauen\, was schon w
+ ächst.\nKosten: nur Regie\nAnmeldung am besten schriftlich: office@diebru
+ ecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Brücke-Schrebergarten
+DTSTART;TZID=Europe/Vienna:20270416T140000
+DTEND;TZID=Europe/Vienna:20270416T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270417-sa@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Lurgrotte Peggau – Tropfsteinhöhle
+DESCRIPTION:Abenteuer unter der Erde: Tropfsteine\, Höhlenbär und Geheim
+ gänge!\nKosten: € 14 + Regie\nAnmeldung am besten schriftlich: office@d
+ iebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Peggau
+DTSTART;TZID=Europe/Vienna:20270417T090000
+DTEND;TZID=Europe/Vienna:20270417T170000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270422-oh@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Kräuter fürs Schrebergartl (Tag der Erde)
+DESCRIPTION:Zum Tag der Erde gehen wir gemeinsam ins Schrebergartl und pfl
+ anzen dort unsere Kräuter ein. Treffpunkt 17:00 in der Brücke\, wir gehe
+ n gemeinsam hin.\nKosten: gratis · Material € 5\nAnmeldung am besten sc
+ hriftlich: office@diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Brücke-Schrebergarten
+DTSTART;TZID=Europe/Vienna:20270422T170000
+DTEND;TZID=Europe/Vienna:20270422T200000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270423-blau@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Besuch bei der Polizei
+DESCRIPTION:Wir besuchen eine Polizeiinspektion\, sitzen im Streifenwagen 
+ und erfahren\, was die Polizei den ganzen Tag macht.\nAnfrage offen – Te
+ rmin noch nicht fix.\nKosten: nur Regie\nAnmeldung am besten schriftlich: 
+ office@diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Graz
+DTSTART;TZID=Europe/Vienna:20270423T140000
+DTEND;TZID=Europe/Vienna:20270423T180000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270424-sa@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Riegersburg: Burg & Greifvogelwarte
+DESCRIPTION:Hoch hinauf zur Burg und Adler\, Falken und Eulen bei der Flug
+ schau erleben.\nKosten: € 20 + Regie\nAnmeldung am besten schriftlich: o
+ ffice@diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Riegersburg
+DTSTART;TZID=Europe/Vienna:20270424T090000
+DTEND;TZID=Europe/Vienna:20270424T170000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270429-oh@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Maibaum-Deko
+DESCRIPTION:Wir basteln bunte Bänder und Deko für den Mai.\nKosten: grat
+ is · Material € 4\nAnmeldung am besten schriftlich: office@diebruecke.c
+ c – oder Tel. 0316 67 22 48
+LOCATION:Brücke
+DTSTART;TZID=Europe/Vienna:20270429T170000
+DTEND;TZID=Europe/Vienna:20270429T200000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270430-fr@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Lendwirbel – Straßenfest im Lend
+DESCRIPTION:Musik\, Straßenkunst und Flohmarkt im Lendviertel – wir sin
+ d mittendrin!\nKosten: nur Regie\nAnmeldung am besten schriftlich: office@
+ diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Graz-Lend
+DTSTART;TZID=Europe/Vienna:20270430T140000
+DTEND;TZID=Europe/Vienna:20270430T180000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270505-extra@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Protesttag Gleichstellung & Poetry Slam „Frausein
+ “
+DESCRIPTION:Am 5. Mai ist Europäischer Protesttag für die Gleichstellung
+  von Menschen mit Behinderungen – passend dazu gibt's in der Brücke Poe
+ try Slam & Ausstellung.\nKosten: nur Regie\nAnmeldung am besten schriftlic
+ h: office@diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Brücke
+DTSTART;TZID=Europe/Vienna:20270505T170000
+DTEND;TZID=Europe/Vienna:20270505T200000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270513-oh@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Wraps-Party
+DESCRIPTION:Jede:r füllt den eigenen Wrap.\nKosten: gratis · Material 
+ € 5\nAnmeldung am besten schriftlich: office@diebruecke.cc – oder Tel.
+  0316 67 22 48
+LOCATION:Brücke
+DTSTART;TZID=Europe/Vienna:20270513T170000
+DTEND;TZID=Europe/Vienna:20270513T200000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270520-oh@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Nudel-Kochduell
+DESCRIPTION:Zwei Teams\, eine Jury – wer kocht das beste Nudelgericht?\n
+ Kosten: gratis · Material € 6\nAnmeldung am besten schriftlich: office@
+ diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Brücke
+DTSTART;TZID=Europe/Vienna:20270520T170000
+DTEND;TZID=Europe/Vienna:20270520T200000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270521-blau@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Besuch beim Bundesheer
+DESCRIPTION:Kaserne erleben: Fahrzeuge\, Hubschrauber oder Katastrophenhil
+ fe-Gerät aus der Nähe ansehen.\nAnfrage offen – Termin noch nicht fix.
+ \nKosten: nur Regie\nAnmeldung am besten schriftlich: office@diebruecke.cc
+  – oder Tel. 0316 67 22 48
+LOCATION:Graz
+DTSTART;TZID=Europe/Vienna:20270521T140000
+DTEND;TZID=Europe/Vienna:20270521T180000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270522-sa@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Vergnügungspark Graz
+DESCRIPTION:Autodrom\, Riesenrad und Zuckerwatte – ein Tag im Vergnügun
+ gspark!\nKosten: € 20 + Regie\nAnmeldung am besten schriftlich: office@d
+ iebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Graz Messe
+DTSTART;TZID=Europe/Vienna:20270522T090000
+DTEND;TZID=Europe/Vienna:20270522T170000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270528-camp@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Hüttencamp Aflenz
+DESCRIPTION:Abenteuer und Entspannung auf unserer Lieblings-Alm.\nKosten: 
+ siehe Camps\nAnmeldung am besten schriftlich: office@diebruecke.cc – ode
+ r Tel. 0316 67 22 48
+LOCATION:Aflenzer Bürgeralm
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270531
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270603-oh@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Erdbeer-Marmelade
+DESCRIPTION:Wir kochen Erdbeer-Marmelade ein – für uns und zum Verkauf.
+ \nKosten: gratis · Material € 6\nAnmeldung am besten schriftlich: offic
+ e@diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Brücke
+DTSTART;TZID=Europe/Vienna:20270603T170000
+DTEND;TZID=Europe/Vienna:20270603T200000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270604-fr@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Schreber-Garteln
+DESCRIPTION:Gießen\, jäten\, ernten – im Schrebergarten wächst schon 
+ einiges!\nKosten: nur Regie\nAnmeldung am besten schriftlich: office@diebr
+ uecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Brücke-Schrebergarten
+DTSTART;TZID=Europe/Vienna:20270604T140000
+DTEND;TZID=Europe/Vienna:20270604T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270605-sa@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Stubenbergsee: Minigolf & Seerunde
+DESCRIPTION:Sommer-Auftakt am See: Minigolf\, Spaziergang und Eis.\nKosten
+ : € 10 + Regie\nAnmeldung am besten schriftlich: office@diebruecke.cc 
+ – oder Tel. 0316 67 22 48
+LOCATION:Stubenberg
+DTSTART;TZID=Europe/Vienna:20270605T090000
+DTEND;TZID=Europe/Vienna:20270605T170000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270610-oh@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Grillabend
+DESCRIPTION:Grillabend im Garten.\nKosten: gratis · Material € 6\nAnmel
+ dung am besten schriftlich: office@diebruecke.cc – oder Tel. 0316 67 22 
+ 48
+LOCATION:Brücke (Garten)
+DTSTART;TZID=Europe/Vienna:20270610T170000
+DTEND;TZID=Europe/Vienna:20270610T200000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270611-fr@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Schreber-Garteln mit Picknick
+DESCRIPTION:Erst garteln\, dann picknicken: Wir packen den Picknickkorb un
+ d genießen den Sommer im Schrebergartl.\nKosten: € 5 + Regie\nAnmeldung
+  am besten schriftlich: office@diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Brücke-Schrebergarten
+DTSTART;TZID=Europe/Vienna:20270611T140000
+DTEND;TZID=Europe/Vienna:20270611T180000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270612-sa@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Freibad-Saisonstart
+DESCRIPTION:Ab ins Wasser! Wir eröffnen die Badesaison im Freibad (Augart
+ enbad oder Bad Straßgang).\nKosten: € 6 + Regie\nAnmeldung am besten sc
+ hriftlich: office@diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Graz
+DTSTART;TZID=Europe/Vienna:20270612T090000
+DTEND;TZID=Europe/Vienna:20270612T170000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270617-oh@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Eis selber machen
+DESCRIPTION:Wir machen unser eigenes Frucht-Eis.\nKosten: gratis · Materi
+ al € 5\nAnmeldung am besten schriftlich: office@diebruecke.cc – oder T
+ el. 0316 67 22 48
+LOCATION:Brücke
+DTSTART;TZID=Europe/Vienna:20270617T170000
+DTEND;TZID=Europe/Vienna:20270617T200000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270618-fr@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Schreber-Garteln & Kräuterlimonade
+DESCRIPTION:Wir ernten Minze & Melisse und machen daraus Limonade.\nKosten
+ : € 2 + Regie\nAnmeldung am besten schriftlich: office@diebruecke.cc –
+  oder Tel. 0316 67 22 48
+LOCATION:Brücke-Schrebergarten
+DTSTART;TZID=Europe/Vienna:20270618T140000
+DTEND;TZID=Europe/Vienna:20270618T180000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270619-sa@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Schwarzlsee: Baden & Beachvolleyball
+DESCRIPTION:Sonne\, See und Beachvolleyball am Schwarzlsee.\nKosten: € 6
+  + Regie\nAnmeldung am besten schriftlich: office@diebruecke.cc – oder T
+ el. 0316 67 22 48
+LOCATION:Unterpremstätten
+DTSTART;TZID=Europe/Vienna:20270619T090000
+DTEND;TZID=Europe/Vienna:20270619T170000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270624-oh@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Sommer-Abschlussfest
+DESCRIPTION:Wir feiern den Sommer und den längsten Tag des Jahres: Grille
+ n\, Spiele\, Fotos vom Halbjahr und Sonnwend-Stimmung an der Feuerschale.\
+ nKosten: gratis · Material € 8\nAnmeldung am besten schriftlich: office
+ @diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Brücke (Garten)
+DTSTART;TZID=Europe/Vienna:20270624T170000
+DTEND;TZID=Europe/Vienna:20270624T200000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270625-fr@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Murwärts-Deko: Wir schmücken den Garten
+DESCRIPTION:Lichterketten\, Fähnchen\, Blumen: Wir machen den Brücke-Gar
+ ten schön fürs Open-Air-Konzert am Abend.\nKosten: € 3 + Regie\nAnmeld
+ ung am besten schriftlich: office@diebruecke.cc – oder Tel. 0316 67 22 4
+ 8
+LOCATION:Brücke (Garten)
+DTSTART;TZID=Europe/Vienna:20270625T140000
+DTEND;TZID=Europe/Vienna:20270625T180000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270626-sa@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Schloss Eggenberg & Pfauen-Picknick
+DESCRIPTION:Schlosspark mit Pfauen\, Planetengarten und großem Picknick z
+ um Abschluss.\nKosten: € 5 + Regie\nAnmeldung am besten schriftlich: off
+ ice@diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Graz-Eggenberg
+DTSTART;TZID=Europe/Vienna:20270626T090000
+DTEND;TZID=Europe/Vienna:20270626T170000
+END:VEVENT
+END:VCALENDAR

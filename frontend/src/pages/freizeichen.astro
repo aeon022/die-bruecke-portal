@@ -1,0 +1,106 @@
+---
+import MainLayout from '../layouts/layout.astro';
+import Einfach from '../components/Einfach.astro';
+
+// Neues Heft = Dateien in public/freizeichen/ und src/data/freizeichen/ tauschen, Werte hier anpassen.
+// Audio + Sprechtexte erzeugt fz/audio_build.py aus programm.json, das Kalender-Abo fz/ics_build.py.
+const ausgabe = 'FreiZeichen #1 · Februar bis Juni 2027';
+const pdf = '/freizeichen/FreiZeichen-1-2027_Februar-Juni.pdf';
+const ics = '/freizeichen/freizeichen-2027-1.ics';
+const telefon = '0316 67 22 48';
+const mail = 'office@diebruecke.cc';
+const mailto = `mailto:${mail}?subject=${encodeURIComponent('Anmeldung FreiZeichen')}`;
+
+const texte = import.meta.glob('../data/freizeichen/*.txt', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+const kapitel = [
+    ['00-hallo', 'Hallo und Anmeldung'],
+    ['01-februar', 'Februar'],
+    ['02-maerz', 'März'],
+    ['03-april', 'April'],
+    ['04-mai', 'Mai'],
+    ['05-juni', 'Juni'],
+].map(([slug, titel]) => ({ slug, titel, mp3: `/freizeichen/audio/${slug}.mp3`, text: texte[`../data/freizeichen/${slug}.txt`] ?? '' }));
+---
+
+<MainLayout title="FreiZeichen – Freizeitprogramm" image="/freizeichen/og.jpg" leicht description={`${ausgabe}: das Programm der Freizeitassistenz der Brücke zum Lesen, Anhören und als Kalender-Abo.`}>
+    <Einfach title="FreiZeichen: unser Freizeit-Programm">
+        <p>Im FreiZeichen stehen alle Termine der Freizeit-Assistenz.<br/>Von Februar bis Juni 2027.</p>
+        <p>Du kannst das Programm hier <strong>anhören</strong>.<br/>Drück auf den Knopf mit dem Dreieck.</p>
+        <ul>
+            {kapitel.map((k) => (
+                <li><span class="block font-bold">{k.titel}</span><audio controls preload="none" src={k.mp3} class="w-full mt-2 mb-4"></audio></li>
+            ))}
+        </ul>
+        <p>Du willst mitmachen?<br/>Schreib uns am besten eine E-Mail: <a href={mailto}>{mail}</a></p>
+        <p>Du kannst uns auch anrufen: <a href="tel:+43316672248">{telefon}</a></p>
+        <p><a href={pdf} target="_blank" rel="noopener">Das Heft als PDF lesen</a></p>
+    </Einfach>
+    <div class="hide-on-ll px-4 md:px-6 pb-16 md:pb-24">
+
+        <section class="relative z-10 px-6 sm:px-10 pt-20 pb-24 bg-white dark:bg-slate-900 rounded-t-[48px] md:rounded-t-[64px] overflow-hidden transition-colors duration-500">
+            <div class="max-w-5xl mx-auto relative z-10 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <div>
+                    <div class="inline-flex items-center px-4 py-2 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs font-bold mb-8">
+                        {ausgabe}
+                    </div>
+                    <h1 class="text-5xl md:text-7xl font-display font-black tracking-tight leading-[0.95] mb-8 text-transparent bg-clip-text bg-gradient-to-br from-rose-500 via-rose-600 to-indigo-700">
+                        FreiZeichen
+                    </h1>
+                    <p class="text-lg md:text-xl text-slate-600 dark:text-slate-400 leading-relaxed font-medium max-w-md mb-10">
+                        Das Programm der Freizeitassistenz: Ausflüge, Kochabende, Feste, City-Trips und das Hüttencamp in Aflenz. Zum Lesen, zum Anhören und als Kalender-Abo.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href={pdf} target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-3 px-8 py-4 whitespace-nowrap rounded-full bg-rose-600 hover:bg-rose-600 text-white font-bold transition-colors">
+                            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Heft lesen
+                        </a>
+                        <a href="#anhoeren" class="inline-flex items-center justify-center gap-3 px-8 py-4 whitespace-nowrap rounded-full bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-900 dark:text-white font-bold transition-colors">
+                            <i class="fa-solid fa-headphones" aria-hidden="true"></i> Anhören
+                        </a>
+                    </div>
+                    <p class="mt-6 text-sm text-slate-500 dark:text-slate-400">PDF mit Texten für Screenreader. Anmeldung am besten schriftlich an <a href={mailto} class="underline font-bold">{mail}</a> oder telefonisch unter <a href="tel:+43316672248" class="underline font-bold">{telefon}</a>. Gedruckt gibt es das Heft bei uns in der Grabenstraße 39a.</p>
+                </div>
+                <a href={pdf} target="_blank" rel="noopener" class="block justify-self-center">
+                    <img src="/freizeichen/titel.webp" width="900" height="1273" alt="Titelseite des FreiZeichen-Hefts Februar bis Juni 2027 mit Gruppenfoto" class="w-full max-w-sm rounded-xl shadow-[0_30px_60px_rgba(0,0,0,0.18)] -rotate-2 hover:rotate-0 transition-transform duration-500" />
+                </a>
+            </div>
+        </section>
+
+        <section id="anhoeren" class="px-6 sm:px-10 py-20 bg-slate-50 dark:bg-slate-950 transition-colors duration-500 scroll-mt-24">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-display font-black text-slate-900 dark:text-white mb-4">Zum Anhören</h2>
+                <p class="text-slate-600 dark:text-slate-400 mb-10 max-w-2xl">Alle Termine vorgelesen, Monat für Monat. Den Text zum Mitlesen gibt es unter jedem Kapitel.</p>
+                <ol class="grid md:grid-cols-2 gap-4">
+                    {kapitel.map((k) => (
+                        <li class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800">
+                            <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-3">{k.titel}</h3>
+                            <audio controls preload="none" src={k.mp3} class="w-full" aria-label={`FreiZeichen anhören: ${k.titel}`}></audio>
+                            {k.text && (
+                                <details class="mt-3 text-sm text-slate-600 dark:text-slate-400">
+                                    <summary class="cursor-pointer font-bold text-slate-700 dark:text-slate-300">Text zum Mitlesen</summary>
+                                    <div class="mt-3 whitespace-pre-line leading-relaxed">{k.text}</div>
+                                </details>
+                            )}
+                        </li>
+                    ))}
+                </ol>
+            </div>
+        </section>
+
+        <section class="px-6 sm:px-10 py-20 bg-white dark:bg-slate-900 rounded-b-[48px] md:rounded-b-[64px] transition-colors duration-500">
+            <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+                <div class="bg-rose-600 text-white rounded-3xl p-8">
+                    <i class="fa-solid fa-calendar-plus text-3xl mb-5" aria-hidden="true"></i>
+                    <h2 class="text-2xl md:text-3xl font-display font-black mb-3">Alle Termine im Handy</h2>
+                    <p class="leading-relaxed mb-6">Für Betreuer:innen und Angehörige: Das Kalender-Abo holt alle FreiZeichen-Termine in deinen Kalender. Ändert sich ein Termin, ändert er sich auch bei dir.</p>
+                    <a href={ics} class="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-white text-rose-700 font-bold">
+                        <i class="fa-solid fa-download" aria-hidden="true"></i> Kalender abonnieren
+                    </a>
+                </div>
+                <div>
+                    <h2 class="text-2xl font-display font-black text-slate-900 dark:text-white mb-2">Mitmachen</h2>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed">Melde dich am besten schriftlich an: <a href={mailto} class="underline font-bold">{mail}</a>. Telefonisch geht es auch unter <a href="tel:+43316672248" class="underline font-bold">{telefon}</a>. Mehr zur Freizeitassistenz findest du bei unseren <a href="/services" class="underline font-bold">Services</a>.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+</MainLayout>
