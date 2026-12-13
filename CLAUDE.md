@@ -29,10 +29,10 @@ Monorepo: `frontend/` (Astro 5, SSR via `@astrojs/node` standalone, Tailwind) un
 - Seite `/zeitung` (`frontend/src/pages/zeitung.astro`), PDFs und Titelbilder in `frontend/public/zeitung/`. Neue Ausgabe: Dateien tauschen, Werte oben in der Seite anpassen. Verlinkt in Footer, Command Palette und `/about`.
 - Directus-Flow „Auto Generate Slug“ hängt das Jahr aus dem Eintrag an (Events: `start_date`), sonst das aktuelle Jahr. Vorhandene Slugs werden nie überschrieben (verschickte Links) – daher heißt z. B. Rock the Dog 06.02.2027 weiter `rock-the-dog-2026`.
 
-## FreiZeichen (FA-Programmheft, 13.12.2026, lokal, nicht deployt)
+## FreiZeichen (FA-Programmheft, live seit 13.12.2026)
 - Seite `/freizeichen` (`frontend/src/pages/freizeichen.astro`): Heft-PDF (PDF/UA), Audio je Monat (`public/freizeichen/audio/*.mp3`, eigenes `<audio>`, kein externer Player), Text zum Mitlesen aus `src/data/freizeichen/*.txt`, Kalender-Abo `public/freizeichen/freizeichen-2027-1.ics`. Verlinkt in Footer, Command Palette, Sitemap, Einfache-Sprache-Hinweis.
 - Erzeugen: `audio_build.py` (Sprechtexte; MP3 mit `azure_tts.py`, Stimme de-AT-IngridNeural, Key `AZURE_SPEECH_KEY`/`AZURE_SPEECH_REGION` in `.env`, Gratis-Tarif F0) und `ics_build.py` aus `programm.json` (OneDrive `Folder Designs/FreiZeichen #1 2027/`). Bei Terminänderung beide neu laufen lassen und Dateien tauschen.
-- Vor Commit/Deploy: Fotofreigaben (Repo ist öffentlich, PDF enthält Fotos).
+- Fotofreigaben laut Checkliste im OneDrive-Ordner nachziehen (Repo öffentlich, PDF enthält Fotos).
 
 ## Einfache Sprache
 
