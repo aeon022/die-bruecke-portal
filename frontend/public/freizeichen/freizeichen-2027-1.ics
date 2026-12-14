@@ -453,13 +453,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fz2027-1-20270521-fr@diebruecke.social
 DTSTAMP:20261213T120000Z
-SUMMARY:FreiZeichen: Discgolf am Rosenhain
-DESCRIPTION:Frisbee trifft Golf – wir spielen den Discgolf-Parcours am R
- osenhain.\nKosten: nur Regie\nAnmeldung am besten schriftlich: office@dieb
- ruecke.cc – oder Tel. 0316 67 22 48
-LOCATION:Graz
-DTSTART;TZID=Europe/Vienna:20270521T140000
-DTEND;TZID=Europe/Vienna:20270521T180000
+SUMMARY:FreiZeichen: Ball der VIELFALT
+DESCRIPTION:Ein Fest der Menschlichkeit und ein Ball ohne Barrieren: tanze
+ n\, feiern und viele Leute treffen – ohne Kleidervorschrift\, Eintritt f
+ rei.\nKosten: nur Regie\nAnmeldung am besten schriftlich: office@diebrueck
+ e.cc – oder Tel. 0316 67 22 48
+LOCATION:Graz\, Kammersäle (Strauchergasse 32)
+DTSTART;TZID=Europe/Vienna:20270521T163000
+DTEND;TZID=Europe/Vienna:20270521T230000
 END:VEVENT
 BEGIN:VEVENT
 UID:fz2027-1-20270522-sa@diebruecke.social
