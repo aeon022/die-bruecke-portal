@@ -372,14 +372,13 @@ DTSTART;TZID=Europe/Vienna:20270422T170000
 DTEND;TZID=Europe/Vienna:20270422T200000
 END:VEVENT
 BEGIN:VEVENT
-UID:fz2027-1-20270423-blau@diebruecke.social
+UID:fz2027-1-20270423-fr@diebruecke.social
 DTSTAMP:20261213T120000Z
-SUMMARY:FreiZeichen: Besuch bei der Polizei
-DESCRIPTION:Wir besuchen eine Polizeiinspektion\, sitzen im Streifenwagen 
- und erfahren\, was die Polizei den ganzen Tag macht.\nAnfrage offen – Te
- rmin noch nicht fix.\nKosten: nur Regie\nAnmeldung am besten schriftlich: 
- office@diebruecke.cc – oder Tel. 0316 67 22 48
-LOCATION:Graz
+SUMMARY:FreiZeichen: Schreber-Garteln
+DESCRIPTION:Gießen\, jäten\, säen – unser Schrebergarten braucht uns!
+ \nKosten: nur Regie\nAnmeldung am besten schriftlich: office@diebruecke.cc
+  – oder Tel. 0316 67 22 48
+LOCATION:Brücke-Schrebergarten
 DTSTART;TZID=Europe/Vienna:20270423T140000
 DTEND;TZID=Europe/Vienna:20270423T180000
 END:VEVENT
@@ -452,13 +451,12 @@ DTSTART;TZID=Europe/Vienna:20270520T170000
 DTEND;TZID=Europe/Vienna:20270520T200000
 END:VEVENT
 BEGIN:VEVENT
-UID:fz2027-1-20270521-blau@diebruecke.social
+UID:fz2027-1-20270521-fr@diebruecke.social
 DTSTAMP:20261213T120000Z
-SUMMARY:FreiZeichen: Besuch beim Bundesheer
-DESCRIPTION:Kaserne erleben: Fahrzeuge\, Hubschrauber oder Katastrophenhil
- fe-Gerät aus der Nähe ansehen.\nAnfrage offen – Termin noch nicht fix.
- \nKosten: nur Regie\nAnmeldung am besten schriftlich: office@diebruecke.cc
-  – oder Tel. 0316 67 22 48
+SUMMARY:FreiZeichen: Discgolf am Rosenhain
+DESCRIPTION:Frisbee trifft Golf – wir spielen den Discgolf-Parcours am R
+ osenhain.\nKosten: nur Regie\nAnmeldung am besten schriftlich: office@dieb
+ ruecke.cc – oder Tel. 0316 67 22 48
 LOCATION:Graz
 DTSTART;TZID=Europe/Vienna:20270521T140000
 DTEND;TZID=Europe/Vienna:20270521T180000
@@ -583,6 +581,17 @@ DESCRIPTION:Sonne\, See und Beachvolleyball am Schwarzlsee.\nKosten: € 6
 LOCATION:Unterpremstätten
 DTSTART;TZID=Europe/Vienna:20270619T090000
 DTEND;TZID=Europe/Vienna:20270619T170000
+END:VEVENT
+BEGIN:VEVENT
+UID:fz2027-1-20270623-blau@diebruecke.social
+DTSTAMP:20261213T120000Z
+SUMMARY:FreiZeichen: Bundesheer: Tag der Schulen in der Auster
+DESCRIPTION:Das Bundesheer stellt sich vor: Einheiten\, Ausrüstung und Fa
+ hrzeuge aus der Nähe ansehen.\nKosten: nur Regie\nAnmeldung am besten sch
+ riftlich: office@diebruecke.cc – oder Tel. 0316 67 22 48
+LOCATION:Graz-Eggenberg\, Auster
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
 END:VEVENT
 BEGIN:VEVENT
 UID:fz2027-1-20270624-oh@diebruecke.social

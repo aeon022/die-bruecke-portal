@@ -14,8 +14,8 @@ export function terminListe(heute = new Date()): Termin[] {
     .map((x) => {
       const datum = new Date(JAHR, MON[x.mon] - 1, Number(x.day));
       const wd = x.wd === 'FR – SO' ? 'Fr–So' : x.wd.charAt(0) + x.wd.slice(1, 2).toLowerCase();
-      const label = `${wd} ${x.day}.${String(MON[x.mon]).padStart(2, '0')}.: ${x.title}${x.kind === 'blau' ? ' (Anfrage offen)' : ''}`;
-      return { id: `${JAHR}-${String(MON[x.mon]).padStart(2, '0')}-${x.day}-${x.kind}`, label, monat: x.mon, datum, offen: x.kind === 'blau' };
+      const label = `${wd} ${x.day}.${String(MON[x.mon]).padStart(2, '0')}.: ${x.title}${x.offen ? ' (Anfrage offen)' : ''}`;
+      return { id: `${JAHR}-${String(MON[x.mon]).padStart(2, '0')}-${x.day}-${x.kind}`, label, monat: x.mon, datum, offen: !!x.offen };
     })
     .filter((t) => t.datum >= start);
 }
