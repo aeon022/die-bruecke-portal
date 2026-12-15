@@ -217,10 +217,13 @@ BEGIN:VEVENT
 UID:fz2027-1-20270312-blau@diebruecke.social
 DTSTAMP:20261213T120000Z
 SUMMARY:FreiZeichen: Besuch beim Roten Kreuz Graz-Stadt
-DESCRIPTION:Fix zugesagt! Wir schauen uns einen Rettungswagen von innen an
- \, lernen das Rote Kreuz kennen und üben Erste Hilfe und den Notruf 144.\
- nKosten: nur Regie\nAnmeldung am besten schriftlich: office@diebruecke.cc 
- – oder Tel. 0316 67 22 48
+DESCRIPTION:Fix zugesagt! Das Rote Kreuz Graz-Stadt lädt uns ein. Wir erf
+ ahren\, was das Rote Kreuz alles macht\, und schauen uns einen Rettungswag
+ en ganz genau von innen an. Dann üben wir die wichtigsten Erste-Hilfe-Han
+ dgriffe: Was mache ich\, wenn jemand Hilfe braucht? Und was sage ich\, wen
+ n ich den Notruf 144 wähle? Dauer: ca. 2 Stunden. Barrierefrei: Eingang M
+ ünzgrabenstraße 151\, mit Rollstuhl-WC.\nKosten: nur Regie\nAnmeldung am
+  besten schriftlich: office@diebruecke.cc – oder Tel. 0316 67 22 48
 LOCATION:Graz\, Rotes Kreuz Münzgrabenstraße 151
 DTSTART;TZID=Europe/Vienna:20270312T140000
 DTEND;TZID=Europe/Vienna:20270312T160000
