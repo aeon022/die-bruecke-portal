@@ -277,15 +277,15 @@
   "day": "12",
   "mon": "März",
   "wd": "FREITAG",
-  "zeit": "14:00–18:00",
+  "zeit": "14:00–16:00",
   "title": "Besuch beim Roten Kreuz Graz-Stadt",
-  "ort": "Graz",
-  "text": "Wie sieht ein Rettungsauto von innen aus? Wir lernen die Sanitäter:innen kennen und üben Erste Hilfe.",
-  "konzert": "",
+  "ort": "Graz, Rotes Kreuz Münzgrabenstraße 151",
+  "text": "Fix zugesagt! Wir schauen uns einen Rettungswagen von innen an, lernen das Rote Kreuz kennen und üben Erste Hilfe und den Notruf 144.",
+  "konzert": "Gunther Schuller Group",
   "oeffi": "",
   "kosten": "nur Regie",
   "icons": [],
-  "offen": true
+  "offen": false
  },
  {
   "kind": "sa",

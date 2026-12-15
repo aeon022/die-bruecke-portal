@@ -217,13 +217,13 @@ BEGIN:VEVENT
 UID:fz2027-1-20270312-blau@diebruecke.social
 DTSTAMP:20261213T120000Z
 SUMMARY:FreiZeichen: Besuch beim Roten Kreuz Graz-Stadt
-DESCRIPTION:Wie sieht ein Rettungsauto von innen aus? Wir lernen die Sanit
- äter:innen kennen und üben Erste Hilfe.\nAnfrage offen – Termin noch n
- icht fix.\nKosten: nur Regie\nAnmeldung am besten schriftlich: office@dieb
- ruecke.cc – oder Tel. 0316 67 22 48
-LOCATION:Graz
+DESCRIPTION:Fix zugesagt! Wir schauen uns einen Rettungswagen von innen an
+ \, lernen das Rote Kreuz kennen und üben Erste Hilfe und den Notruf 144.\
+ nKosten: nur Regie\nAnmeldung am besten schriftlich: office@diebruecke.cc 
+ – oder Tel. 0316 67 22 48
+LOCATION:Graz\, Rotes Kreuz Münzgrabenstraße 151
 DTSTART;TZID=Europe/Vienna:20270312T140000
-DTEND;TZID=Europe/Vienna:20270312T180000
+DTEND;TZID=Europe/Vienna:20270312T160000
 END:VEVENT
 BEGIN:VEVENT
 UID:fz2027-1-20270313-sa@diebruecke.social
