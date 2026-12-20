@@ -40,6 +40,10 @@ const defaultOpeningHours = [
     { label: "Veranstaltungstage", time: "17:30 – 23:30", highlight: true }
 ];
 const openingHours = settings?.opening_hours || defaultOpeningHours;
+// Schließzeit (Weihnachten): Hinweis über den Bürozeiten, verschwindet nach `bis` von selbst
+const SCHLIESSZEIT = { von: '2026-12-21', bis: '2027-01-11', text: 'Von 21. Dezember 2026 bis 11. Jänner 2027 ist unser Büro geschlossen. Anfragen bitte an office@diebruecke.cc – wir melden uns danach.' };
+const heute = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Vienna' });
+const schliesszeitAktiv = heute <= SCHLIESSZEIT.bis;
 
 // B) Barrierefreiheit
 const defaultAccessItems = [
@@ -156,7 +160,7 @@ const schemaData = {
 </Einfach>
 <div class="hide-on-ll">
     {/* JSON-Data-Islands für das Live-Script */}
-    <script id="opening-hours-data" type="application/json" set:html={JSON.stringify(openingHours)}></script>
+    <script id="opening-hours-data" type="application/json" data-zu-von={SCHLIESSZEIT.von} data-zu-bis={SCHLIESSZEIT.bis} set:html={JSON.stringify(openingHours)}></script>
     <script id="events-data" type="application/json" set:html={JSON.stringify(upcomingEvents)}></script>
     
     <div class="home-content px-4 md:px-6">
@@ -215,6 +219,12 @@ const schemaData = {
                 {/* --- ÖFFNUNGSZEITEN --- */}
                 <div>
                     <h3 class="text-2xl font-display font-bold text-slate-900 dark:text-white mb-6">Bürozeiten</h3>
+                    {schliesszeitAktiv && (
+                        <p class="flex items-start gap-3 mb-6 rounded-2xl px-5 py-4 bg-rose-50 dark:bg-rose-900/20 border border-rose-200 dark:border-rose-900/50 text-rose-800 dark:text-rose-300 font-medium" role="note">
+                            <i class="fa-solid fa-tree mt-1" aria-hidden="true"></i>
+                            <span>{SCHLIESSZEIT.text.split('office@diebruecke.cc')[0]}<a class="underline font-bold" href="mailto:office@diebruecke.cc">office@diebruecke.cc</a>{SCHLIESSZEIT.text.split('office@diebruecke.cc')[1]}</span>
+                        </p>
+                    )}
                     <ul class="space-y-4 text-slate-600 dark:text-slate-300">
                         {openingHours.map((slot: any) => (
                             <li class={`grid grid-cols-[1fr_auto] gap-4 border-b border-slate-100 dark:border-slate-800 pb-2 items-start ${slot.highlight ? 'text-rose-600 dark:text-rose-400 font-medium' : ''}`}>
@@ -414,8 +424,10 @@ const schemaData = {
         const currentMinutesOfDay = now.getHours() * 60 + now.getMinutes();
         let isOpen = false;
 
-        // 1. REGULÄRE ZEITEN PRÜFEN
-        hoursData.forEach(slot => {
+        // 1. REGULÄRE ZEITEN PRÜFEN (nicht während der Schließzeit)
+        const tag = now.toLocaleDateString('sv-SE', { timeZone: 'Europe/Vienna' });
+        const zu = tag >= (hoursDataEl.dataset.zuVon || '9') && tag <= (hoursDataEl.dataset.zuBis || '0');
+        if (!zu) hoursData.forEach(slot => {
             const l = slot.label.toLowerCase();
             let activeDays = [];
             
