@@ -3,6 +3,7 @@ import MainLayout from '../layouts/layout.astro';
 import Einfach from '../components/Einfach.astro';
 import NewsletterForm from '../components/NewsletterForm.astro';
 import LocationCard from '../components/LocationCard.astro';
+import { SCHLIESSZEIT, schliesszeitAktiv } from '../lib/schliesszeit';
 import { directus } from '../lib/directus';
 import { readSingleton, readItems } from '@directus/sdk';
 
@@ -41,9 +42,7 @@ const defaultOpeningHours = [
 ];
 const openingHours = settings?.opening_hours || defaultOpeningHours;
 // Schließzeit (Weihnachten): Hinweis über den Bürozeiten, verschwindet nach `bis` von selbst
-const SCHLIESSZEIT = { von: '2026-12-21', bis: '2027-01-11', text: 'Von 21. Dezember 2026 bis 11. Jänner 2027 ist unser Büro geschlossen. Anfragen bitte an office@diebruecke.cc – wir melden uns danach.' };
-const heute = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Vienna' });
-const schliesszeitAktiv = heute <= SCHLIESSZEIT.bis;
+const zuAktiv = schliesszeitAktiv();
 
 // B) Barrierefreiheit
 const defaultAccessItems = [
@@ -219,7 +218,7 @@ const schemaData = {
                 {/* --- ÖFFNUNGSZEITEN --- */}
                 <div>
                     <h3 class="text-2xl font-display font-bold text-slate-900 dark:text-white mb-6">Bürozeiten</h3>
-                    {schliesszeitAktiv && (
+                    {zuAktiv && (
                         <p class="flex items-start gap-3 mb-6 rounded-2xl px-5 py-4 bg-rose-50 dark:bg-rose-900/20 border border-rose-200 dark:border-rose-900/50 text-rose-800 dark:text-rose-300 font-medium" role="note">
                             <i class="fa-solid fa-tree mt-1" aria-hidden="true"></i>
                             <span>{SCHLIESSZEIT.text.split('office@diebruecke.cc')[0]}<a class="underline font-bold" href="mailto:office@diebruecke.cc">office@diebruecke.cc</a>{SCHLIESSZEIT.text.split('office@diebruecke.cc')[1]}</span>

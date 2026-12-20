@@ -1,0 +1,23 @@
+---
+// Kleines Pop-up auf der Startseite während der Schließzeit; einmal geschlossen, bleibt es weg (localStorage).
+import { SCHLIESSZEIT, schliesszeitAktiv } from '../../lib/schliesszeit';
+---
+{schliesszeitAktiv() && (
+  <aside id="zu-popup" hidden aria-label="Hinweis: Weihnachtspause" class="fixed z-50 top-24 left-4 right-4 sm:top-auto sm:right-auto sm:bottom-8 sm:left-8 sm:w-[380px] rounded-3xl bg-white dark:bg-slate-900 border border-rose-200 dark:border-rose-900/50 shadow-2xl p-6">
+    <button type="button" id="zu-popup-x" class="absolute top-3 right-3 w-9 h-9 rounded-full text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-rose-500" aria-label="Hinweis schließen"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    <p class="text-xs font-black uppercase tracking-widest text-rose-600 dark:text-rose-400 mb-2">🎄 Frohe Weihnachten &amp; guten Rutsch!</p>
+    <p class="font-display font-bold text-lg text-slate-900 dark:text-white leading-snug mb-2">Unser Büro macht Winterschlaf.</p>
+    <p class="text-sm text-slate-600 dark:text-slate-300 mb-4">Geschlossen von 21. Dezember bis 11. Jänner, ab Mittwoch, 13. Jänner, sind wir wieder da. Anfragen bitte an <a class="underline font-bold" href="mailto:office@diebruecke.cc">office@diebruecke.cc</a>.</p>
+    <a href={SCHLIESSZEIT.blog} class="inline-flex items-center gap-2 text-sm font-bold text-rose-700 dark:text-rose-400 hover:underline">Mehr lesen <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+  </aside>
+)}
+<script>
+  const KEY = 'zu-popup-weihnachten-2026';
+  const box = document.getElementById('zu-popup');
+  if (box && !localStorage.getItem(KEY)) {
+    box.hidden = false;
+    const zu = () => { box.hidden = true; localStorage.setItem(KEY, '1'); };
+    document.getElementById('zu-popup-x')?.addEventListener('click', zu);
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !box.hidden) zu(); });
+  }
+</script>

@@ -18,6 +18,7 @@ import ZeitungGutschein from '../components/home/ZeitungGutschein.astro';
 import MitgliedHinweis from '../components/common/MitgliedHinweis.astro';
 import Einfach from '../components/Einfach.astro';
 import Safelist from '../components/Safelist.astro';
+import SchliesszeitPopup from '../components/common/SchliesszeitPopup.astro';
 
 const ASSET_URL = 'https://api.diebruecke.social/assets'; 
 
@@ -148,4 +149,5 @@ const seoDescription = heroSubline.replace(/<[^>]*>/g, '');
         <Pionier />
         <CTA />
     </article>
+<SchliesszeitPopup />
 </MainLayout>
