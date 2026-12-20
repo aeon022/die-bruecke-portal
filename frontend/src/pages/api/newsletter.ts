@@ -1,4 +1,5 @@
 import type { APIRoute } from 'astro';
+import { spamGrund, spamAntwort } from '../../lib/spamschutz';
 
 const env = (k: string) => process.env[k] ?? (import.meta.env as Record<string, string>)[k];
 const json = (message: string, status = 200) =>
@@ -9,7 +10,8 @@ export const POST: APIRoute = async ({ request }) => {
     const data = await request.json();
 
     // Honeypot - siehe api/contact.ts
-    if (data.website_check) return json('Fast geschafft – bitte bestätige deine E-Mail-Adresse.');
+    const spam = await spamGrund(data);
+    if (spam) return spamAntwort(spam, request, 'Fast geschafft – bitte bestätige deine E-Mail-Adresse.');
 
     const email = String(data.email || '').trim();
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !data.consent) {

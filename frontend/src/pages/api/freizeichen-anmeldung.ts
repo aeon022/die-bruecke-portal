@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { createItem } from '@directus/sdk';
 import { directusForms } from '../../lib/directus';
 import { terminListe } from '../../lib/freizeichen';
+import { spamGrund, spamAntwort } from '../../lib/spamschutz';
 
 // FreiZeichen-Anmeldung → Directus `inbox` (Flow „Kontaktformular → E-Mail“ schickt sie an office@).
 const ok = (message: string, status = 200) => new Response(JSON.stringify({ message }), { status });
@@ -9,7 +10,8 @@ const ok = (message: string, status = 200) => new Response(JSON.stringify({ mess
 export const POST: APIRoute = async ({ request }) => {
   try {
     const d = await request.json();
-    if (d.website_check) return ok('Danke! Deine Anmeldung ist bei uns angekommen.'); // Honeypot: Bot glauben lassen
+    const spam = await spamGrund(d);
+    if (spam) return spamAntwort(spam, request, 'Danke! Deine Anmeldung ist bei uns angekommen.');
 
     const name = String(d.name || '').trim();
     const email = String(d.email || '').trim();

@@ -561,6 +561,7 @@ const teamEvents = [
                 tier_label: tier.label,
                 payment_method: paymentMethod,
                 website_check: raw.website_check,
+                ...(await window.spamschutz?.()),
             };
 
             try {

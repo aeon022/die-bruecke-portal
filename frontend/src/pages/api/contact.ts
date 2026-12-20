@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { directusForms } from '../../lib/directus';
 import { createItem } from '@directus/sdk';
+import { spamGrund, spamAntwort } from '../../lib/spamschutz';
 
 export const POST: APIRoute = async ({ request }) => {
   try {
@@ -9,12 +10,8 @@ export const POST: APIRoute = async ({ request }) => {
     // 1. SPAM CHECK (Honeypot)
     // Wenn das versteckte Feld ausgefüllt ist, ist es ein Bot -> Silent Fail
     // (Wir senden 200 OK zurück, damit der Bot denkt, er war erfolgreich)
-    if (data.website_check && data.website_check.length > 0) {
-        console.warn(`Spam-Bot blockiert. IP: ${request.headers.get('x-forwarded-for') || 'unbekannt'}`);
-        return new Response(JSON.stringify({ 
-            message: "Nachricht erfolgreich gesendet!" 
-        }), { status: 200 });
-    }
+    const spam = await spamGrund(data);
+    if (spam) return spamAntwort(spam, request);
 
     // 2. VALIDIERUNG (Wichtig: Das fehlte in deinem Code!)
     if (!data.name || !data.email || !data.message) {

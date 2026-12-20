@@ -25,3 +25,5 @@ services:
       - BREVO_DOI_REDIRECT_URL=${BREVO_DOI_REDIRECT_URL}
       - MEMBERS_API_URL=${MEMBERS_API_URL:-https://internal.diebruecke.social}
       - MEMBERS_API_KEY=${MEMBERS_API_KEY:-}
+      # Spamschutz der Formulare (ALTCHA), zufälliger Schlüssel nur in der Server-.env
+      - ALTCHA_HMAC_KEY=${ALTCHA_HMAC_KEY:-}

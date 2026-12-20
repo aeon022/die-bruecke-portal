@@ -17,7 +17,7 @@ Monorepo: `frontend/` (Astro 5, SSR via `@astrojs/node` standalone, Tailwind) un
 - Bestätigungsseite: `/newsletter-bestaetigt` (Ziel der Brevo-Weiterleitung)
 - Env (Repo-Root-`.env` und Server-`.env`, durchgereicht in `frontend/docker-compose.yml`): `BREVO_API_KEY`, `BREVO_LIST_ID` (3 = Liste „Interessenten"), `BREVO_DOI_TEMPLATE_ID` (42 = eigenes DOI-Template mit „du“), `BREVO_DOI_REDIRECT_URL`, optional `BREVO_GEWINNSPIEL_LIST_ID` (Zusatzliste für Anmeldungen über `/gewinnspiel`; leer = keine Markierung)
 - Brevo blockt API-Aufrufe von nicht freigegebenen IPs (https://app.brevo.com/security/authorised_ips). Lokal und Server-IP müssen freigegeben sein. Der Key hat keine Rechte auf Templates/Sender.
-- Kein Google reCAPTCHA (Datenschutz): Spam-Schutz nur über Honeypot.
+- Kein Google reCAPTCHA (Datenschutz). Spamschutz aller Formulare (Kontakt, Mitgliedschaft, Newsletter, FreiZeichen) seit 20.12.2026 in `lib/spamschutz.ts`: Honeypot `website_check`, Mindest-Ausfüllzeit 3 s (Feld `t`) und ALTCHA (Rechenaufgabe im Browser, `/api/altcha`, Helfer `window.spamschutz()` in `layout.astro`, Paket `altcha-lib`). Schlüssel `ALTCHA_HMAC_KEY` nur in der Server-`frontend/.env`; fehlt er, wird ALTCHA übersprungen (Warnung im Log). Abgewiesene Einsendungen: `docker logs bruecke_beta | grep 'Spam blockiert'`.
 - Keine Secrets in Code, Commits oder Chat. Beim Wechsel des Keys nur `.env` ändern und den Container neu bauen.
 
 ## Directus-Zugang für Claude

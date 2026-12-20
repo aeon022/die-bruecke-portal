@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { directusForms } from '../../lib/directus';
 import { createItem } from '@directus/sdk';
+import { spamGrund, spamAntwort } from '../../lib/spamschutz';
 
 const MEMBERS_API_URL = process.env.MEMBERS_API_URL || import.meta.env.MEMBERS_API_URL || 'https://internal.diebruecke.social';
 const MEMBERS_API_KEY = process.env.MEMBERS_API_KEY || import.meta.env.MEMBERS_API_KEY || '';
@@ -30,11 +31,8 @@ export const POST: APIRoute = async ({ request }) => {
     const data = await request.json();
 
     // SPAM CHECK (Honeypot) - siehe api/contact.ts
-    if (data.website_check && data.website_check.length > 0) {
-      return new Response(JSON.stringify({
-        message: "Anfrage erfolgreich gesendet!"
-      }), { status: 200 });
-    }
+    const spam = await spamGrund(data);
+    if (spam) return spamAntwort(spam, request, "Anfrage erfolgreich gesendet!");
 
     if (!data.first_name || !data.last_name || !data.email || !data.membership_type) {
       return new Response(JSON.stringify({

@@ -185,7 +185,7 @@ const kapitel = [
             if (!form.reportValidity()) return;
             btn.disabled = true;
             try {
-                const r = await fetch('/api/freizeichen-anmeldung', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+                const r = await fetch('/api/freizeichen-anmeldung', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...data, ...(await (window as any).spamschutz?.()) }) });
                 const res = await r.json();
                 zeige(res.message, r.ok);
                 if (r.ok) { form.reset(); zaehle(); }

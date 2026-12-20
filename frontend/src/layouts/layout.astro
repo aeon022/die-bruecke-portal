@@ -217,5 +217,19 @@ const socialImage = image
     </div>
 
     <CommandPalette />
+    <script>
+      // Spamschutz für alle Formulare (Server: lib/spamschutz.ts): Ladezeit + ALTCHA-Lösung, erst beim Absenden gerechnet.
+      import { solveChallenge } from 'altcha-lib';
+      const geladen = Date.now();
+      (window as any).spamschutz = async () => {
+        const out: Record<string, unknown> = { t: geladen };
+        try {
+          const c = await (await fetch('/api/altcha', { cache: 'no-store' })).json();
+          const s = c && await solveChallenge(c.challenge, c.salt, c.algorithm, c.maxnumber).promise;
+          if (s) out.altcha = btoa(JSON.stringify({ algorithm: c.algorithm, challenge: c.challenge, number: s.number, salt: c.salt, signature: c.signature }));
+        } catch { /* Server entscheidet; ohne Lösung wird die Einsendung dort abgelehnt */ }
+        return out;
+      };
+    </script>
   </body>
 </html>
