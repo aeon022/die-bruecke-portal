@@ -117,6 +117,9 @@ const einlassText = event.series?.slug === 'murwaerts-festival'
   ? 'Grillen & Chillen ab 19:00 · bei Schlechtwetter im Saal'
   : `Einstimmen am Vereinsbuffet ab ${hhmm(Math.max(60, saalMin))} · Saal ab ${hhmm(saalMin)}`;
 const weekday = displayDate.toLocaleDateString('de-DE', { weekday: 'long' });
+// Tagesveranstaltung (ab 5 h, z. B. Brautag): kein Einstimmen/Saal-Hinweis, stattdessen Ende
+const tagesEvent = duration >= 5 * 60 * 60 * 1000;
+const endeString = new Date(displayDate.getTime() + duration).toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' });
 
 // Zuerst Termine derselben Serie, dann die nächsten anderen
 const others = allEvents.filter((e: any) => e.id !== event.id);
@@ -336,8 +339,12 @@ const shareMail = 'mailto:?subject=' + encodeURIComponent(event.title + ' – Di
                 </div>
                 <div>
                   <span class="block font-bold text-slate-900 dark:text-white text-lg">{timeString} Uhr</span>
-                  <span class="block text-slate-500 dark:text-slate-400">{einlassText}</span>
-                  <span class="block text-xs font-bold text-rose-600 dark:text-rose-400 mt-1">Freie Platzwahl</span>
+                  {tagesEvent ? (
+                    <span class="block text-slate-500 dark:text-slate-400">bis {endeString} Uhr</span>
+                  ) : (<>
+                    <span class="block text-slate-500 dark:text-slate-400">{einlassText}</span>
+                    <span class="block text-xs font-bold text-rose-600 dark:text-rose-400 mt-1">Freie Platzwahl</span>
+                  </>)}
                   <span class="block text-xs text-slate-500 dark:text-slate-400 mt-2 leading-snug">Jeder Euro am Vereinsbuffet und jede <a href="/join/mitgliedschaft" class="underline underline-offset-2 hover:text-rose-600">Mitgliedschaft</a> kommt direkt unseren Projekten zugute – sozial wie kulturell.</span>
                 </div>
               </div>
