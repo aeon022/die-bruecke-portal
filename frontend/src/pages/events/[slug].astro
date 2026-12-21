@@ -406,7 +406,7 @@ const shareMail = 'mailto:?subject=' + encodeURIComponent(event.title + ' – Di
 
               {/* --- NEU: ERMÄßIGUNGEN (GLOBAL SETTINGS) --- */}
               {/* Zeigt die Ermäßigungen nur an, wenn in global_settings 'event_discounts_info' gefüllt ist */}
-              {globalSettings?.event_discounts_info && !event.is_free_entry && (
+              {globalSettings?.event_discounts_info && !event.is_free_entry && pretixLink && (
                 <div class="bg-yellow-50 dark:bg-yellow-900/10 border border-yellow-100 dark:border-yellow-900/30 rounded-xl p-4 mt-4">
                    <div class="flex items-center gap-2 mb-2 text-yellow-800 dark:text-yellow-200 font-bold text-sm uppercase tracking-wider">
                        <i class="fa-solid fa-percent text-yellow-600 dark:text-yellow-400"></i>
